@@ -2,6 +2,11 @@ name: Refresh Korean Assets
 
 on:
   workflow_dispatch:
+    inputs:
+      teams:
+        description: "Canonical team slugs to refresh, comma-separated (blank keeps the full Korean image refresh)"
+        required: false
+        default: ""
   schedule:
     - cron: "0 18 * * *"
 
@@ -23,7 +28,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install pymupdf pillow pypdf2 pytesseract pyyaml pandas requests beautifulsoup4 opencv-python playwright
+          python -m pip install pymupdf==1.26.7 pillow==10.4.0 pypdf2 pytesseract pyyaml pandas requests beautifulsoup4 opencv-python==4.12.0.88 playwright pytest
 
       - name: Check refresh entry points
         env:
@@ -35,29 +40,71 @@ jobs:
       - name: Render Korean card images
         env:
           PYTHONPATH: .
-        run: python tools/render_korean_warcom_cards.py
+          REFRESH_TEAMS: ${{ inputs.teams }}
+        run: |
+          args=()
+          if [ -n "$REFRESH_TEAMS" ]; then
+            args+=(--teams "$REFRESH_TEAMS")
+          fi
+          python tools/render_korean_warcom_cards.py "${args[@]}" --cache-dir work/korean-render-cache --report work/korean-render-report.json
+
+      - name: Refresh selected teams' source metadata
+        if: ${{ inputs.teams != '' }}
+        env:
+          PYTHONPATH: .
+          REFRESH_TEAMS: ${{ inputs.teams }}
+        run: |
+          python -m pipeline.main --source warcom --step front_end --teams "$REFRESH_TEAMS" --jobs 1
+          python -m pipeline.main --source warcom --from build_structure --to content_analysis --teams "$REFRESH_TEAMS" --jobs 1
+          python -m pipeline.main --step extract_stats --teams "$REFRESH_TEAMS" --jobs 1
 
       - name: Regenerate TTS metadata
         env:
           PYTHONPATH: .
           KT_DATACARDS_REPO_ROOT: https://raw.githubusercontent.com/${{ github.repository }}/{branch}
-          KT_DATACARDS_URL_BRANCH: ${{ github.ref_name }}
-        run: python -m pipeline.main --step generate_tts --force
+          KT_DATACARDS_URL_BRANCH: main
+          REFRESH_TEAMS: ${{ inputs.teams }}
+        run: |
+          args=()
+          if [ -n "$REFRESH_TEAMS" ]; then
+            args+=(--teams "$REFRESH_TEAMS")
+          fi
+          python -m pipeline.main --step generate_tts --force "${args[@]}"
 
       - name: Retarget generated JSON URLs
         env:
           KT_DATACARDS_REPO_ROOT: https://raw.githubusercontent.com/${{ github.repository }}/{branch}
-          KT_DATACARDS_URL_BRANCH: ${{ github.ref_name }}
+          KT_DATACARDS_URL_BRANCH: main
         run: python tools/retarget_output_urls.py output
+
+      - name: Verify generated assets
+        env:
+          PYTHONPATH: .
+          REFRESH_TEAMS: ${{ inputs.teams }}
+        run: |
+          python -m pytest -q tests
+          python .github/skills/kt-datacards/tools/check_all.py
+          if [ -n "$REFRESH_TEAMS" ]; then
+            python tools/verify_official_refresh.py --teams "$REFRESH_TEAMS" --report work/verification.json
+          fi
+
+      - name: Save verification reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: official-refresh-verification
+          path: |
+            work/korean-render-report.json
+            work/verification.json
 
       - name: Commit and push if changed
         run: |
-          if git diff --quiet; then
+          git add output layers/integration
+          if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add output tools/render_korean_warcom_cards.py tools/retarget_output_urls.py pipeline/steps/generate_tts.py pipeline/steps/warcom/scraper.py pipeline/steps/tts_impl.py pipeline/steps/templates/tts_templates.py .github/workflows/refresh-korean-assets.yml
           git commit -m "Refresh Korean Kill Team assets"
           git push

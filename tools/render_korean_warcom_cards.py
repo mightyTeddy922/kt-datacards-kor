@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import logging
 import os
@@ -108,6 +109,13 @@ def _render_team_from_pairs(
     english_cards: List[Path],
     korean_cards: List[Path],
 ) -> Tuple[int, int]:
+    # Positional pairing is safe only for matching card layouts. Check before
+    # writing anything, otherwise a missing page shifts every following card.
+    if len(english_cards) != len(korean_cards):
+        raise ValueError(
+            f"{team}: card-side count mismatch: English={len(english_cards)}, "
+            f"Korean={len(korean_cards)}; explicit mapping required"
+        )
     expected = _flatten_expected_cards(team, structure)
     english_index = {path.name: idx for idx, path in enumerate(english_cards)}
 
@@ -150,8 +158,26 @@ def _download_and_extract(team: str, pdf_url: str, destination: Path, templates:
         raise RuntimeError(f"{team}: failed to download {pdf_url}")
 
     cards_dir = destination / "cards"
+    cache_path = destination / "extraction-cache.json"
+    source_hash = hashlib.sha256(pdf_path.read_bytes()).hexdigest()
+    signature = hashlib.sha256(
+        (source_hash + json.dumps(templates, sort_keys=True)
+         + fitz.VersionBind + str(card_extractor._EDGE_INSET)).encode()
+    ).hexdigest()
+    if cache_path.exists():
+        cache = json.loads(cache_path.read_text(encoding="utf-8"))
+        cards = sorted(cards_dir.glob("*.pdf"))
+        if cache.get("signature") == signature and len(cards) == cache.get("card_count"):
+            logger.info("[%s] reusing %s verified extracted sides", team, len(cards))
+            return cards
+
+    for old_card in cards_dir.glob("*.pdf"):
+        old_card.unlink()
     result = card_extractor.extract_cards(pdf_path, templates, cards_dir, team_name=team, dpi=150)
     cards = sorted(cards_dir.glob("*.pdf"))
+    cache_path.write_text(json.dumps({"signature": signature, "source_url": pdf_url,
+                                     "sha256": source_hash, "card_count": len(cards)}),
+                          encoding="utf-8")
     logger.info(
         "[%s] extracted %s sides from %s pages (%s)",
         team,
@@ -176,7 +202,11 @@ def _supported_korean_teams(
     return teams
 
 
-def render_korean_cards(teams: Optional[List[str]] = None) -> dict:
+def render_korean_cards(teams: Optional[List[str]] = None, cache_dir: Optional[Path] = None) -> dict:
+    if cache_dir is not None:
+        cache_dir = cache_dir.resolve()
+        if not cache_dir.is_relative_to(ROOT):
+            raise ValueError("--cache-dir must be inside the repository (structure paths are repo-relative)")
     templates = card_extractor.load_templates(TEMPLATES_FILE)
     team_config = card_extractor.load_team_config(paths.TEAM_CONFIG)
     english_urls = _fetch_team_urls("english", team_config)
@@ -189,11 +219,12 @@ def render_korean_cards(teams: Optional[List[str]] = None) -> dict:
 
     processed: List[str] = []
     failed: Dict[str, str] = {}
+    sources: Dict[str, dict] = {}
 
     scratch_root = ROOT / "work"
     scratch_root.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="kt-korean-render-", dir=scratch_root) as temp_root:
-        root = Path(temp_root)
+        root = Path(cache_dir) if cache_dir else Path(temp_root)
         for team in supported_teams:
             try:
                 team_root = root / team
@@ -207,6 +238,16 @@ def render_korean_cards(teams: Optional[List[str]] = None) -> dict:
                     raise RuntimeError(f"{team}: english structure classification failed")
 
                 written, side_count = _render_team_from_pairs(team, structure, english_cards, korean_cards)
+                sources[team] = {
+                    "english_url": english_urls[team],
+                    "korean_url": korean_urls[team],
+                    "english_sha256": hashlib.sha256((english_dir / Path(english_urls[team]).name).read_bytes()).hexdigest(),
+                    "korean_sha256": hashlib.sha256((korean_dir / Path(korean_urls[team]).name).read_bytes()).hexdigest(),
+                    "english_sides": len(english_cards),
+                    "korean_sides": len(korean_cards),
+                    "referenced_sides": side_count,
+                    "images": written,
+                }
                 logger.info("[%s] wrote %s images from %s localized sides", team, written, side_count)
                 processed.append(team)
             except Exception as exc:  # noqa: BLE001
@@ -218,12 +259,17 @@ def render_korean_cards(teams: Optional[List[str]] = None) -> dict:
         "failed": len(failed),
         "teams": processed,
         "errors": failed,
+        "sources": sources,
     }
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(
         description="Render official Korean Warhammer Community card images onto the existing English TTS output structure."
+    )
+    parser.add_argument(
+        "--cache-dir", type=Path,
+        help="cache directory inside the repository; PDFs are re-downloaded and split cards are reused by hash",
     )
     parser.add_argument(
         "--teams",
@@ -242,7 +288,7 @@ def main() -> None:
     )
 
     teams = [item.strip() for item in args.teams.split(",")] if args.teams else None
-    report = render_korean_cards(teams)
+    report = render_korean_cards(teams, cache_dir=args.cache_dir)
     if args.report:
         report_path = Path(args.report)
         report_path.parent.mkdir(parents=True, exist_ok=True)

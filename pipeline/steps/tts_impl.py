@@ -379,6 +379,112 @@ def _git_unchanged_from_head(file_path: Path) -> bool | None:
         return None
 
 
+# Adapted from upstream PR #100: preserve each unchanged card side's published
+# version independently, even when the other side of the pair has changed.
+_HEAD_BLOBS: dict[str, str] | None = None
+_HEAD_OBJECT_URLS: dict[str, dict[str, tuple[str, str | None]]] = {}
+_HEAD_EMBEDDED_URLS: dict[str, dict[str, tuple[str, str | None]]] = {}
+
+
+def _same_as_head(file_path: Path) -> bool:
+    global _HEAD_BLOBS
+    import subprocess
+    try:
+        if _HEAD_BLOBS is None:
+            result = subprocess.run(
+                ["git", "-C", str(PROJECT_ROOT), "ls-tree", "-r", "-z", "HEAD", "--", "output"],
+                capture_output=True, check=True,
+            )
+            _HEAD_BLOBS = {}
+            for record in result.stdout.decode().split("\0"):
+                meta, _, relative = record.partition("\t")
+                if relative:
+                    _HEAD_BLOBS[relative] = meta.split()[2]
+        relative = file_path.resolve().relative_to(PROJECT_ROOT.resolve()).as_posix()
+        data = file_path.read_bytes()
+        return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest() == _HEAD_BLOBS.get(relative)
+    except (OSError, ValueError, subprocess.CalledProcessError):
+        return False
+
+
+def _head_published(file_path: Path) -> tuple[str, str | None] | None:
+    import subprocess
+    from urllib.parse import unquote
+    try:
+        relative = file_path.resolve().relative_to((PROJECT_ROOT / "output").resolve()).as_posix()
+    except ValueError:
+        return None
+    team = relative.split("/", 1)[0]
+    if team not in _HEAD_OBJECT_URLS:
+        published = {}
+        try:
+            result = subprocess.run(
+                ["git", "-C", str(PROJECT_ROOT), "show", f"HEAD:output/{team}/{team}-object-urls.json"],
+                capture_output=True, check=True,
+            )
+            data = json.loads(result.stdout)
+            for obj in [data.get("box") or {}] + (data.get("objects") or []):
+                for key, value in obj.items():
+                    if (key == "url" or key.endswith("_url")) and isinstance(value, str) and "?v=" in value:
+                        base, version = value.split("?v=", 1)
+                        if "/output/" in base:
+                            published[unquote(base.split("/output/", 1)[1])] = (version, obj.get("modified"))
+        except (OSError, ValueError, subprocess.CalledProcessError):
+            pass
+        _HEAD_OBJECT_URLS[team] = published
+    if relative in _HEAD_OBJECT_URLS[team]:
+        return _HEAD_OBJECT_URLS[team][relative]
+    # Dice and double-sided tile assets are embedded in the box, but are not
+    # listed in object-urls.json. Preserve their published versions as well.
+    if team not in _HEAD_EMBEDDED_URLS:
+        embedded = {}
+        try:
+            box_name = team.replace("-", " ").title()
+            result = subprocess.run(
+                ["git", "-C", str(PROJECT_ROOT), "show", f"HEAD:output/{team}/tts_objects/{box_name}.json"],
+                capture_output=True, check=True,
+            )
+            def visit(value):
+                if isinstance(value, dict):
+                    for child in value.values():
+                        visit(child)
+                elif isinstance(value, list):
+                    for child in value:
+                        visit(child)
+                elif isinstance(value, str) and value.startswith("https://") and "/output/" in value and "?v=" in value:
+                    base, version = value.split("?v=", 1)
+                    embedded[unquote(base.split("/output/", 1)[1])] = (version, None)
+            visit(json.loads(result.stdout))
+        except (OSError, ValueError, subprocess.CalledProcessError):
+            pass
+        _HEAD_EMBEDDED_URLS[team] = embedded
+    return _HEAD_EMBEDDED_URLS[team].get(relative)
+
+
+def _stable_asset_url(file_path: Path, url: str) -> str:
+    published = _head_published(file_path) if _same_as_head(file_path) else None
+    version = published[0] if published else str(int(file_path.stat().st_mtime))
+    return f"{url}?v={version}"
+
+
+def _pin_unchanged_to_head(entry: dict, files: list[tuple[str, Path, str]]) -> None:
+    pinned = []
+    changed_mtimes = []
+    for key, file_path, url in files:
+        published = _head_published(file_path) if _same_as_head(file_path) else None
+        if published is None:
+            if file_path.exists():
+                changed_mtimes.append(file_path.stat().st_mtime)
+        else:
+            entry[key] = f"{url}?v={published[0]}"
+            pinned.append(published[1])
+    if pinned:
+        if changed_mtimes:
+            entry["modified"] = datetime.fromtimestamp(max(changed_mtimes), tz=timezone.utc).isoformat()
+        elif pinned[0]:
+            entry["modified"] = pinned[0]
+
+
 def _reuse_or_new_single(prev_entry, file_path, url, entry):
     """Single-file entry: reuse prev url/modified if hash matches.
 
@@ -421,6 +527,7 @@ def _reuse_or_new_single(prev_entry, file_path, url, entry):
             mtime = file_path.stat().st_mtime
             entry["url"] = f"{url}?v={int(mtime)}"
             entry["modified"] = datetime.fromtimestamp(mtime, tz=timezone.utc).isoformat()
+    _pin_unchanged_to_head(entry, [("url", file_path, url)])
     entry["hash"] = new_hash
     return entry
 
@@ -472,6 +579,7 @@ def _reuse_or_new_pair(prev_entry, file_a, file_b, url_a, url_b, key_a, key_b, e
             _emit_prev()
         else:
             _emit_new()
+    _pin_unchanged_to_head(entry, [(key_a, file_a, url_a), (key_b, file_b, url_b)])
     entry["hash"] = new_hash
     return entry
 
@@ -939,8 +1047,7 @@ def _build_tile_token_objects(team_name: str, config_dir: Path, output_dir: Path
     mesh_url = ""
     if mesh_src.exists():
         shutil.copy2(mesh_src, tiles_out_dir / "tile-mesh.obj")
-        mesh_v = int((tiles_out_dir / "tile-mesh.obj").stat().st_mtime)
-        mesh_url = f"{github_base}/output/{team_name}/tokens/tiles/tile-mesh.obj?v={mesh_v}"
+        mesh_url = _stable_asset_url(tiles_out_dir / "tile-mesh.obj", f"{github_base}/output/{team_name}/tokens/tiles/tile-mesh.obj")
 
     for tcfg in tile_entries:
         name = tcfg.get('name', '')
@@ -958,10 +1065,8 @@ def _build_tile_token_objects(team_name: str, config_dir: Path, output_dir: Path
         # Publish the served copies under output/ and point the box at them.
         shutil.copy2(front_src, tiles_out_dir / front)
         shutil.copy2(back_src, tiles_out_dir / back)
-        fv = int((tiles_out_dir / front).stat().st_mtime)
-        bv = int((tiles_out_dir / back).stat().st_mtime)
-        front_url = f"{github_base}/output/{team_name}/tokens/tiles/{front}?v={fv}"
-        back_url = f"{github_base}/output/{team_name}/tokens/tiles/{back}?v={bv}"
+        front_url = _stable_asset_url(tiles_out_dir / front, f"{github_base}/output/{team_name}/tokens/tiles/{front}")
+        back_url = _stable_asset_url(tiles_out_dir / back, f"{github_base}/output/{team_name}/tokens/tiles/{back}")
 
         # On-table identity MUST be indistinguishable between tile variants (e.g. a
         # live HY-PEX vs a blank Minefield): the opponent must not learn which is which
@@ -1126,10 +1231,8 @@ def load_token_bag(team_name: str, faction: str, sample_url: str, config_dir: Pa
         size_mm = token_sizes_by_name.get(normalized_name, _TOKEN_BASE_MM)
         token_scale = round(_TOKEN_BASE_SCALE * size_mm / _TOKEN_BASE_MM, 6)
         
-        mesh_mtime = int(obj_path.stat().st_mtime)
-        png_mtime = int(png_path.stat().st_mtime)
-        mesh_url = f"{github_base}/output/{team_name}/tokens/{obj_path.name}?v={mesh_mtime}"
-        diffuse_url = f"{github_base}/output/{team_name}/tokens/{png_path.name}?v={png_mtime}"
+        mesh_url = _stable_asset_url(obj_path, f"{github_base}/output/{team_name}/tokens/{obj_path.name}")
+        diffuse_url = _stable_asset_url(png_path, f"{github_base}/output/{team_name}/tokens/{png_path.name}")
         
         inner_token = {
             "GUID": generate_guid(f"{team_name}:customtoken:{token_name}"),
@@ -1277,10 +1380,8 @@ def load_token_bag(team_name: str, faction: str, sample_url: str, config_dir: Pa
         save_individual_token_json(token_obj, team_name, idx, output_dir)
     
     # Build token bag mesh and icon URLs
-    bag_mesh_mtime = int(bag_mesh_file.stat().st_mtime)
-    bag_icon_mtime = int(bag_icon_file.stat().st_mtime)
-    bag_mesh_url = f"{github_base}/output/{team_name}/tokens/tokenbag/{bag_mesh_file.name}?v={bag_mesh_mtime}"
-    bag_icon_url = f"{github_base}/output/{team_name}/tokens/tokenbag/{bag_icon_file.name}?v={bag_icon_mtime}"
+    bag_mesh_url = _stable_asset_url(bag_mesh_file, f"{github_base}/output/{team_name}/tokens/tokenbag/{bag_mesh_file.name}")
+    bag_icon_url = _stable_asset_url(bag_icon_file, f"{github_base}/output/{team_name}/tokens/tokenbag/{bag_icon_file.name}")
     
     # Create token bag
     token_timestamp = datetime.now(timezone.utc).isoformat()
@@ -1410,8 +1511,7 @@ def load_dice_objects(team_name: str, sample_url: Optional[str], output_dir: Pat
         if not texture_file.exists():
             continue
 
-        mtime = int(texture_file.stat().st_mtime)
-        texture_url = f"{github_base}/output/{team_name}/dice/{filename}?v={mtime}"
+        texture_url = _stable_asset_url(texture_file, f"{github_base}/output/{team_name}/dice/{filename}")
 
         dice_obj = create_custom_dice(nickname, texture_url, team_tag, variant)
         dice_objects.append(dice_obj)
@@ -3461,7 +3561,7 @@ def generate_team_tts_object(team_name: str, cards: list, lua_script: str, box_d
 
     # Get actual file timestamp
     file_mtime = os.path.getmtime(clean_file)
-    actual_timestamp = datetime.fromtimestamp(file_mtime).strftime('%Y-%m-%dT%H:%M:%S')
+    actual_timestamp = datetime.fromtimestamp(file_mtime, tz=timezone.utc).strftime('%Y-%m-%dT%H:%M:%S')
 
     # Mirror MeshURL → ColliderURL (URLs already have correct per-file ?v= timestamps)
     def mirror_collider_urls(obj):
