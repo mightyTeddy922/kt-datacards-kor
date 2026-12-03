@@ -17,7 +17,7 @@ from _common import iter_output_files, PROJECT_ROOT
 
 # Matches https://raw.githubusercontent.com/<owner>/<repo>/<ref>/...
 URL_RE = re.compile(
-    r"https://raw\.githubusercontent\.com/[^/]+/[^/]+/([^/?\"\\\s]+)"
+    r"https://raw\.githubusercontent\.com/[^/]+/[^/]+/(?:refs/heads/)?([^/?\"\\\s]+)"
 )
 ALLOWED_REF = "main"
 

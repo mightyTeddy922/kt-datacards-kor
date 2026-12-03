@@ -143,10 +143,10 @@ def _scrape(teams: Optional[List[str]], force: bool, section: str = "Team Rules"
 
     if teams:
         wanted = {_slug(t) for t in teams}
+        team_config = card_extractor.load_team_config(paths.TEAM_CONFIG)
         filtered = []
         for url in urls:
-            fname = _slug(Path(url).stem)
-            if any(w in fname for w in wanted):
+            if _team_from_filename(Path(url), team_config) in wanted:
                 filtered.append(url)
         logger.info(f"Filtered {len(urls)} scraped URLs down to {len(filtered)} for teams={sorted(wanted)}")
         urls = filtered

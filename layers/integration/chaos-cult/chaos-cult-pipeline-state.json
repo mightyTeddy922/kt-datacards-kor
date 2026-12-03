@@ -1,48 +1,48 @@
 {
   "team": "chaos-cult",
   "pipeline_version": "2.0",
-  "last_updated": "2026-08-19T20:40:07.549292+00:00",
+  "last_updated": "2026-12-03T08:07:52.681287+00:00",
   "steps": {
     "content_analysis": {
       "outputs": {
         "content.json": {
           "path": "layers/integration/chaos-cult/content/chaos-cult-content.json",
-          "hash": "52f00f9a0071d6e40dd2a549bc6e18ef4023a28ee1c146d7f508c8a0dbb7cabf",
-          "modified": "2026-08-15T18:37:16.227515+00:00"
+          "hash": "7cfaea0a85a7686c690afcdc41e1761d9f856308ade4714c6282c99f40d8b507",
+          "modified": "2026-12-03T08:07:52.660001+00:00"
         }
       },
-      "completed": "2026-08-15T18:37:20.369605+00:00",
+      "completed": "2026-12-03T08:07:52.681273+00:00",
       "inputs": {
-        "layers/integration/chaos-cult/manifest.json": "28f3c6d174a3e5ac708b68d86376841f67e79e914b0b8e39758ed28834ccd07d",
-        "config/team-config.yaml": "3866486652c388d422dbad96f89458bc2172fbe12dfc202355763a69d3f798f5",
-        "layers/integration/chaos-cult/chaos-cult-datacard-blessed-blade.pdf": "dfdf5a989ba17af1e503d515ba8a318e22b22680b9575e8bcc2692ec51e21c36",
-        "layers/integration/chaos-cult/chaos-cult-datacard-chaos-devotee.pdf": "a045bb32d7dea7bc8ceea13ca96726718595367ce980b0eb663c708092a095c4",
-        "layers/integration/chaos-cult/chaos-cult-datacard-chaos-mutant.pdf": "9742813c4013373d0f345a7ea0b1f7c245d2687034624307fe1409084c000f4f",
-        "layers/integration/chaos-cult/chaos-cult-datacard-chaos-torment.pdf": "4401bfb07be077b0922f4aafc01d6eb5fc583d73237f7d856cc6081b3ae46c02",
-        "layers/integration/chaos-cult/chaos-cult-datacard-cult-demagogue.pdf": "9c492876b062f576fe0966d024fc00bd4947dd085809397764c99fef15c61995",
-        "layers/integration/chaos-cult/chaos-cult-datacard-iconarch.pdf": "7a9faabecea9690a7718998d1f74668dea118de3cd4d6de1ffc9a2facb3704f8",
-        "layers/integration/chaos-cult/chaos-cult-datacard-mindwitch.pdf": "9c4df91542cc3aef5d35e8a312861806cea4a5eedfb1498468ffdd0170a46430",
-        "layers/integration/chaos-cult/chaos-cult-equipment-baleful-script.pdf": "74af357ecd1bc2fba299a8f325b6b155943f95592b074c188e33dd4d257ea298",
-        "layers/integration/chaos-cult/chaos-cult-equipment-covert-guises.pdf": "507f3fd3d31c8587d78eecebcf9aa0b5b450cc56dd94db66a132197707751f8d",
-        "layers/integration/chaos-cult/chaos-cult-equipment-unholy-talisman.pdf": "81d1be4aa466982701b598d5fdba2a50c1ae310b6f61a53cebc4462abffbae9e",
-        "layers/integration/chaos-cult/chaos-cult-equipment-vile-blessing.pdf": "151c8769dcc085ea927a32486c89eac6186f3a5dc3d076a11c59fdd5282063f0",
-        "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-1.pdf": "200e366e09d9db4ac62cfe8409799d6c399424cc97df9fcc26d8a380e2d8718c",
-        "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-2.pdf": "eba6473786f609fa9400cafe5a8c1487771ae6ad94e58a9359a5a4944f7812dd",
-        "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-3.pdf": "1881b79407b5733b7317f1e047e9af9851904062b59c5d157d54729b574868d0",
-        "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-4.pdf": "ffde1b07e8889e027c1b2b82bb8267ea62f587ed95f36619591dc220e93123a3",
-        "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-5.pdf": "aee35c105673177f888fa1ce55f2258956be42759fb63d671a04e53e2aff1e79",
-        "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-6.pdf": "f013ae43e3abaa1f5a8164c46566d882e7f31b388e0206f3a92b0e90c4b7cda1",
-        "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-7.pdf": "e8e90dce7778fded30b2f9fff759c13376b1ac0819b61198af7f5a3babd7d1bf",
-        "layers/integration/chaos-cult/chaos-cult-faction-rule-mutation.pdf": "6d46639e2a6cf6b8a73a5831d4e28fd9ca43d84bb819445a055b5875cf5f1b62",
-        "layers/integration/chaos-cult/chaos-cult-firefight-ploy-abhorrent-mutation.pdf": "01daa0f6526888988d4898aa528781e33858e31e0d9662baa687646831eb41cd",
-        "layers/integration/chaos-cult/chaos-cult-firefight-ploy-faithful-follower.pdf": "2dcf5a0038c1dadaae703d400a0a7bfa31d6cdd2c6ae1316d2f8315fd718fb80",
-        "layers/integration/chaos-cult/chaos-cult-firefight-ploy-frenzied-demise.pdf": "885810475e838e7c42b5ddf5f5ace183c1373dfd5f08594e0ca86739ae19ba5f",
-        "layers/integration/chaos-cult/chaos-cult-firefight-ploy-unleash-the-daemon.pdf": "649b34032e6d08bffe6a1c83bd0c1614989c6d5c68bc401adf824073e61b0219",
-        "layers/integration/chaos-cult/chaos-cult-operatives-selection-operative-selection.pdf": "efc83077e44f499978b8d5304ad28601659908a2ff7534bd5a6fe6894ce90765",
-        "layers/integration/chaos-cult/chaos-cult-strategy-ploy-creatures-of-nightmare.pdf": "37c6dce07cb556ac328e2f278de6468e633acae826a3a2ad390fb2a9d22f4990",
-        "layers/integration/chaos-cult/chaos-cult-strategy-ploy-exaltation-in-pain.pdf": "edb96ef46cf42280971731ee14d9fffcd0bcf5bef629e9a9b4b0c09fb6495d14",
-        "layers/integration/chaos-cult/chaos-cult-strategy-ploy-fervent-onslaught.pdf": "24f9372ad149b7c14c716155bd3d92cbee98067f794c6aabca620da1edb09600",
-        "layers/integration/chaos-cult/chaos-cult-strategy-ploy-sickening-aura.pdf": "f64bd570d3884bb4b097f78673da9da5d77866379c7e9d002f18beaffefafdb4"
+        "layers/integration/chaos-cult/manifest.json": "953db5ce87fa334f3260774ab5fd200d36b790ac73998cd1476d10b73f0f7e61",
+        "config/team-config.yaml": "f519a4a58a2c96dcda0d1bf7cbb5f51e71f5194eb68396b61ad6697a5593e2d3",
+        "layers/integration/chaos-cult/chaos-cult-datacard-blessed-blade.pdf": "2433197c9c61b6fbf33548c94eb0c01b72f35000f5590dab2d981dd3d83bc621",
+        "layers/integration/chaos-cult/chaos-cult-datacard-chaos-devotee.pdf": "af39b0b624f55a149c6e4c1f8642a58341255e6b993d0f2514c06975d402b5ac",
+        "layers/integration/chaos-cult/chaos-cult-datacard-chaos-mutant.pdf": "4bd556671738b4e1b8344ab294800f5c4f3e2fc49242f9d519529c2edea8095f",
+        "layers/integration/chaos-cult/chaos-cult-datacard-chaos-torment.pdf": "11f320143f6fb316916d29c1db82bfbd17d96a8bcdf46539cb10ac1e05733652",
+        "layers/integration/chaos-cult/chaos-cult-datacard-cult-demagogue.pdf": "e6bdac249c22807a0c0b0bc0f1f66827fadf7b9738a7756a88c2b92a1f3bfb34",
+        "layers/integration/chaos-cult/chaos-cult-datacard-iconarch.pdf": "b383f399c2138717ca56d2e5866d81474024209fff9387f5610572e2091906c4",
+        "layers/integration/chaos-cult/chaos-cult-datacard-mindwitch.pdf": "d09f1b1b9d5626b4d728a2b2b4920f1d0803ab23258ffd69a1e0250577acf44c",
+        "layers/integration/chaos-cult/chaos-cult-equipment-baleful-script.pdf": "5f4d57ebb990fad907c4c3dd256083d3a05acac1b866d5fec02d684fe332a6a2",
+        "layers/integration/chaos-cult/chaos-cult-equipment-covert-guises.pdf": "70d8cfdcd567fdfe7d1639693b32280f4006d21724c1d4d06c16a958b028633b",
+        "layers/integration/chaos-cult/chaos-cult-equipment-unholy-talisman.pdf": "1238124f222a786e2e6ff11f76d2de8ee43ff4513c068f5038b1254c0ab68ba6",
+        "layers/integration/chaos-cult/chaos-cult-equipment-vile-blessing.pdf": "c4720f120c38eae384200dadfd7ab36611595f80cfe3c4461f15ff2662fe6d86",
+        "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-1.pdf": "f3a65b6a0b0d860d02c1728686d8f5858a7ffd2419150bd4aaa7fbdb35be5a7e",
+        "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-2.pdf": "6ed586aacc9cd3cda038145eb61897f7661467568de91067666079acf46b6b00",
+        "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-3.pdf": "dd6738442a979a72b2f8cd6b6e09ee1f332a80ab2691d5a5c082dcb35c5c4328",
+        "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-4.pdf": "b00561b39e1d5515563a5aaee706c7adce77613add50b028a8677d0083b4aeca",
+        "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-5.pdf": "07778a6993d75aea8d96ce2c40cac23dcdc8d876c97c20b417fb4fb6d162b8ca",
+        "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-6.pdf": "48032ad071658ee8ba9555f3367e9c5e378c95fe99954f3f685db1cb841b8214",
+        "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-7.pdf": "1d93819ed841131c9cab9c48bd093b0dcc6e289ab4bd070faf855927938138e4",
+        "layers/integration/chaos-cult/chaos-cult-faction-rule-mutation.pdf": "6f6b6977826d07614eaf22ff83e08dc424ff12e34c505041edcaaf85fe70ba4d",
+        "layers/integration/chaos-cult/chaos-cult-firefight-ploy-abhorrent-mutation.pdf": "a83779c621f579ece757eec4de753b9566e9a1211a696ecb15b60e7f3a20d8e2",
+        "layers/integration/chaos-cult/chaos-cult-firefight-ploy-faithful-follower.pdf": "42d7680d24a598c6bf8f887a0d8a9e48b4d11fcafef969ca33c39fe98b49ddc7",
+        "layers/integration/chaos-cult/chaos-cult-firefight-ploy-frenzied-demise.pdf": "711401534e35d7dd9d6966e9d7c742b1a52200f9df26ab0bda37b61a7bd30bac",
+        "layers/integration/chaos-cult/chaos-cult-firefight-ploy-unleash-the-daemon.pdf": "c3819fc6d75233ca8bf983aa411ea62984ec843bdc09c4861e1fa76cd2046c76",
+        "layers/integration/chaos-cult/chaos-cult-operatives-selection-operative-selection.pdf": "7ed5ffd506bde0de727875084850128b5408095b614a5bced23f10c6e2161212",
+        "layers/integration/chaos-cult/chaos-cult-strategy-ploy-creatures-of-nightmare.pdf": "4a94e35dd3967931d13e94f6fc839c9a7ed1b3e9bef1adad9dbdc4f5ba8631c5",
+        "layers/integration/chaos-cult/chaos-cult-strategy-ploy-exaltation-in-pain.pdf": "c8af4ffd4eb4ede48258de191d52490eb584e683f9fdb82ef249fe63a429fb23",
+        "layers/integration/chaos-cult/chaos-cult-strategy-ploy-fervent-onslaught.pdf": "91452285ee4349c0b327ea51e5ead754c5558167f0cd9f29db2d6529704a8124",
+        "layers/integration/chaos-cult/chaos-cult-strategy-ploy-sickening-aura.pdf": "e42c63746472142e13df90881c6e577fb5b1cd5f7bc3019763a8bc644bde8825"
       }
     },
     "extract_backsides": {
@@ -438,13 +438,13 @@
       "outputs": {
         "team-data.json": {
           "path": "output/chaos-cult/data/chaos-cult-team-data.json",
-          "hash": "52f00f9a0071d6e40dd2a549bc6e18ef4023a28ee1c146d7f508c8a0dbb7cabf",
-          "modified": "2026-07-21T11:00:39.420554+00:00"
+          "hash": "7cfaea0a85a7686c690afcdc41e1761d9f856308ade4714c6282c99f40d8b507",
+          "modified": "2026-12-03T07:24:38.094862+00:00"
         }
       },
-      "completed": "2026-07-21T11:00:39.423785+00:00",
+      "completed": "2026-12-03T07:24:38.094980+00:00",
       "inputs": {
-        "layers/integration/chaos-cult/content/chaos-cult-content.json": "52f00f9a0071d6e40dd2a549bc6e18ef4023a28ee1c146d7f508c8a0dbb7cabf"
+        "layers/integration/chaos-cult/content/chaos-cult-content.json": "7cfaea0a85a7686c690afcdc41e1761d9f856308ade4714c6282c99f40d8b507"
       }
     },
     "generate_tts": {
@@ -456,100 +456,98 @@
         },
         "tts_objects/Chaos Cult.json": {
           "path": "output/chaos-cult/tts_objects/Chaos Cult.json",
-          "hash": "7808a906101ee2b089e3ce317186e2e37f71cce17de3f2c3311c0a2b417fbf1f",
-          "modified": "2026-08-19T20:40:07.389687+00:00"
+          "hash": "9e83914582a645cd86af7741a15348be7c3468e40dfed75c687a3c98bb3c2182",
+          "modified": "2026-12-03T07:42:20.759691+00:00"
         }
       },
-      "completed": "2026-08-19T20:40:07.549265+00:00",
+      "completed": "2026-12-03T07:42:20.776662+00:00",
       "inputs": {
         "config/team-config.yaml": "f519a4a58a2c96dcda0d1bf7cbb5f51e71f5194eb68396b61ad6697a5593e2d3",
         "config/team-guids.json": "906473ddbf256345a4150df497def05ec513f95948b27d6fc98fa6dba00bb7d0",
         "output/chaos-cult/cards/datacards/blessed-blade-back.jpg": "4706bf0697b7842b0005dca726b930b42abd8094899150f1cf326039970f6484",
-        "output/chaos-cult/cards/datacards/blessed-blade-front.jpg": "0c4e87da45557f7624ab4554812538259637e0c391a3feebea33841d7d66b07b",
+        "output/chaos-cult/cards/datacards/blessed-blade-front.jpg": "55d5498c38068852d9f259e8d5c37135b5f5fc7894328cb068b1b21fcc3c530e",
         "output/chaos-cult/cards/datacards/chaos-devotee-back.jpg": "4706bf0697b7842b0005dca726b930b42abd8094899150f1cf326039970f6484",
-        "output/chaos-cult/cards/datacards/chaos-devotee-front.jpg": "edb1053202183deba3e5f8f77752e4002141b961fc80452b6f12be9718a68756",
+        "output/chaos-cult/cards/datacards/chaos-devotee-front.jpg": "f0e8b0e0fee3925333d14a726a5c76f00c380ce467b0f3f5cee1c739bde92f79",
         "output/chaos-cult/cards/datacards/chaos-mutant-back.jpg": "4706bf0697b7842b0005dca726b930b42abd8094899150f1cf326039970f6484",
-        "output/chaos-cult/cards/datacards/chaos-mutant-front.jpg": "67d79490aa43529828362118a8864dc8c989d7810e1147f7741b186055aaffbf",
+        "output/chaos-cult/cards/datacards/chaos-mutant-front.jpg": "2eb5371c6b989bd2d1025838319c4ffa7c74744f15cd56a42f7e3fb3ab85c161",
         "output/chaos-cult/cards/datacards/chaos-torment-back.jpg": "4706bf0697b7842b0005dca726b930b42abd8094899150f1cf326039970f6484",
-        "output/chaos-cult/cards/datacards/chaos-torment-front.jpg": "57eb905e6899215c475e38171a791924e8406dcb067cf993506dbfcb863eb58d",
+        "output/chaos-cult/cards/datacards/chaos-torment-front.jpg": "e137cbce11bd08d3d5fe9f063f6d7aa423fa169cc124ed401f018a110c891fec",
         "output/chaos-cult/cards/datacards/cult-demagogue-back.jpg": "4706bf0697b7842b0005dca726b930b42abd8094899150f1cf326039970f6484",
-        "output/chaos-cult/cards/datacards/cult-demagogue-front.jpg": "e4f5bde4e40a35a266ecc439231012acde12a4e0cc3ffd7454334ef1582c5bf1",
-        "output/chaos-cult/cards/datacards/iconarch-back.jpg": "2c90c8ca769374bde37d95d23af328c8ff7b5d06a7d2da75260233b329f355bc",
-        "output/chaos-cult/cards/datacards/iconarch-front.jpg": "efe63fe012353866e02a291ade953880c9a636896cde23c6a3f6da1bb8753a6b",
+        "output/chaos-cult/cards/datacards/cult-demagogue-front.jpg": "dfa43085c9bd1beaa03a158f117e2e265f802420db9eea2279b2a385516201d5",
+        "output/chaos-cult/cards/datacards/iconarch-back.jpg": "69b42d5890fceb5c7ff04f1ce37e62e823f0b83c1ee38257d168a216a34a63c3",
+        "output/chaos-cult/cards/datacards/iconarch-front.jpg": "bd12a46371586fc8b3832d88575ecef0da99732a42e9c966f29ebc2431e33723",
         "output/chaos-cult/cards/datacards/mindwitch-back.jpg": "4706bf0697b7842b0005dca726b930b42abd8094899150f1cf326039970f6484",
-        "output/chaos-cult/cards/datacards/mindwitch-front.jpg": "8978e19195dab721d5d4bc1f5a5bfe4f057785ed7a5b17ff9a7dd07a97a049c7",
+        "output/chaos-cult/cards/datacards/mindwitch-front.jpg": "b8f268f4854473152453b40d5e6b664794ca41a2f85e2e00373df626c5502884",
         "output/chaos-cult/cards/equipment/chaos-cult-baleful-script-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/equipment/chaos-cult-baleful-script-front.jpg": "a9699f664fa1b6de91542b8ad05f4d13beb7639f24eaa7b5613aee4544b42725",
+        "output/chaos-cult/cards/equipment/chaos-cult-baleful-script-front.jpg": "8073e5dc7246eef0658735e24a42995a21f9562a13ebef1d78e72cdf9d30c448",
         "output/chaos-cult/cards/equipment/chaos-cult-covert-guises-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/equipment/chaos-cult-covert-guises-front.jpg": "010616f98760dfa1178b36ebeed48616224215a1f9e8b03b70e80d2647ba74ef",
+        "output/chaos-cult/cards/equipment/chaos-cult-covert-guises-front.jpg": "279e08523c0400cebb63fd182df6dbe9351dd01968abf20b813ab2d44aeff258",
         "output/chaos-cult/cards/equipment/chaos-cult-unholy-talisman-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/equipment/chaos-cult-unholy-talisman-front.jpg": "0f4adf86982f1f1f8f677fa049000bbdff4a80e63096c90acd41859c7a52cd1a",
+        "output/chaos-cult/cards/equipment/chaos-cult-unholy-talisman-front.jpg": "12f162e98c53b61a3104328910f11fdd9019abbd34f9e9f2d913e2f4db02a155",
         "output/chaos-cult/cards/equipment/chaos-cult-vile-blessing-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/equipment/chaos-cult-vile-blessing-front.jpg": "80d2c7e25ea5414ac538a6639575269418856755022c0d30dfcc4bcb97b2b7d1",
+        "output/chaos-cult/cards/equipment/chaos-cult-vile-blessing-front.jpg": "fdce717f18b1c31bc0b0580eb87f269c91781870e1cf3d12c011c16123a6541c",
         "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card1-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card1-front.jpg": "2da4bdcd0c7ee62d39bbf5bea708b8efef887353c26444c905089adb7ebff8f7",
+        "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card1-front.jpg": "b5e8fc8e75ba082b26febe0ee4bff4518a4c435075de342852beb36027906e7d",
         "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card2-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card2-front.jpg": "ac9f970dffdd6042b32ad4555ae05805f18438cd1243a7268dd4ae30f70189c8",
+        "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card2-front.jpg": "78538d30aad46a505709a6d15eba19eaedd25ec803e5a786d471e565165ac384",
         "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card3-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card3-front.jpg": "c66825c78ef97286fb943c7912d54ee8a3614899ad7dc4f5f8280ec964b9d796",
+        "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card3-front.jpg": "9274462cb79b0d0bcb17683f0d4de5f9f8e1aa084714bb516380faae2b8b7221",
         "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card4-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card4-front.jpg": "7f121da6b026c60b6102427c85a732a351910eb53d6e50419fdb5e796da80b70",
+        "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card4-front.jpg": "dddade8b00806a708cf238cf31de5494febaf4cd12963dc60c4a084129206404",
         "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card5-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card5-front.jpg": "0abf2bb02308ca17e13e1975fa41498f2dcfbb6b08631b183779a726ce43f86c",
+        "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card5-front.jpg": "0803e009d96db1dcbfc5333fb374ca823914907fb8773f0b04ba07845f499c3b",
         "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card6-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card6-front.jpg": "9ba7384a7d2401cfb55d602beb54127c8becdba811c53e1d448fbe02fd5dec81",
+        "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card6-front.jpg": "087f74df4701da4a39034cb79a970ab81d43c04cb78443fc004fe1bff9cfa482",
         "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card7-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card7-front.jpg": "d69b0781ee8469daffd60744265eb3f3a800a47a15b01e116b14a920998da8ee",
-        "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card8-back.jpg": "7975fcdedfd89ca17ee7142ba2ba4a441b38820a39571a3032e252a7caa5bc02",
-        "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card8-front.jpg": "b130f3ec3ccb7eedf23eba13d220d2ece2db81a4736684a16e929bf628a7cd0a",
-        "output/chaos-cult/cards/faction_rules/chaos-cult-mutation-back.jpg": "1c2c4e8b61c60b268dd04b26c5740c336fa679c3aa6d0d27cd7eb29496bbfb62",
-        "output/chaos-cult/cards/faction_rules/chaos-cult-mutation-front.jpg": "e43419793ac9a3c211bb503de0e763fb326fd51860896627aa217c81bf779296",
+        "output/chaos-cult/cards/faction_rules/chaos-cult-accursed-gifts-card7-front.jpg": "f2f7a02660b9d243a9e9bc96f57257f2a6bc452da0e819a6f4763dd8cc6b4975",
+        "output/chaos-cult/cards/faction_rules/chaos-cult-mutation-back.jpg": "d0b3a25a44f8a2c46d39698f2b1b791b0ad1f042f828d466f8baec976f91b318",
+        "output/chaos-cult/cards/faction_rules/chaos-cult-mutation-front.jpg": "20a7b9464e021b7312d670e2697e7bf5da3ad0cd20688c4d979d7e8c702e5f30",
         "output/chaos-cult/cards/firefight_ploys/chaos-cult-abhorrent-mutation-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/firefight_ploys/chaos-cult-abhorrent-mutation-front.jpg": "b32b4654aed76c51ff154abc43a5b8800a9805900bd9031b0b073d2790a5564d",
+        "output/chaos-cult/cards/firefight_ploys/chaos-cult-abhorrent-mutation-front.jpg": "d5e2599f3be5ee66806c214cc5d65dd125ef176b1ed9ceb1195a5019fdcf1138",
         "output/chaos-cult/cards/firefight_ploys/chaos-cult-faithful-follower-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/firefight_ploys/chaos-cult-faithful-follower-front.jpg": "643cf0dea3e01a46aa2594f7a6d303def9693b4965555122f88a5629b360af00",
+        "output/chaos-cult/cards/firefight_ploys/chaos-cult-faithful-follower-front.jpg": "77afb9c05a7fb16ed74cf5edd8c3bca12b9154de4669e0bcbaba37679b137bd8",
         "output/chaos-cult/cards/firefight_ploys/chaos-cult-frenzied-demise-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/firefight_ploys/chaos-cult-frenzied-demise-front.jpg": "053ff309b6ed07dfab49012d5531ba87f00f835da1557cd2b90ef185e96013b5",
+        "output/chaos-cult/cards/firefight_ploys/chaos-cult-frenzied-demise-front.jpg": "c67537c42e7147a4abea03b59bc04e04cf662af5c908a075d8d310cc2460a786",
         "output/chaos-cult/cards/firefight_ploys/chaos-cult-unleash-the-daemon-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/firefight_ploys/chaos-cult-unleash-the-daemon-front.jpg": "2ccf8d71d0bb69025469287ebae1edecdef9093d1aea584424d063e30ce3817d",
+        "output/chaos-cult/cards/firefight_ploys/chaos-cult-unleash-the-daemon-front.jpg": "40e6bd3fb66813b27e5689efc0d702a96d4645571edccb59bae5a1ce75a99482",
         "output/chaos-cult/cards/operatives_selection/chaos-cult-operative-selection-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/operatives_selection/chaos-cult-operative-selection-front.jpg": "4136a5d05e30a0bca578845c45b9285046db11387c782efee0e9a4a2e871bad2",
+        "output/chaos-cult/cards/operatives_selection/chaos-cult-operative-selection-front.jpg": "83409c0bf738ed793e4511419d3806b36bc3faeff7932891863313b9bd730ff0",
         "output/chaos-cult/cards/strategy_ploys/chaos-cult-creatures-of-nightmare-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/strategy_ploys/chaos-cult-creatures-of-nightmare-front.jpg": "8a5a1c8b363300d33cb9f249d75368fc8acedac03598aa9546541975bfbd719b",
+        "output/chaos-cult/cards/strategy_ploys/chaos-cult-creatures-of-nightmare-front.jpg": "1af4fdc2f9fbe7f8fb5423df74183a87f8f9927ec1c22644452ed4de33736cfd",
         "output/chaos-cult/cards/strategy_ploys/chaos-cult-exaltation-in-pain-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/strategy_ploys/chaos-cult-exaltation-in-pain-front.jpg": "114384001e09bee73934a5c72d5cbe6ca4aec1346bfb3aa988b046a4f159760c",
+        "output/chaos-cult/cards/strategy_ploys/chaos-cult-exaltation-in-pain-front.jpg": "178350dae854bfe37a001482495e5e835cf0fd589fd5aff3ea2855a01d3a43af",
         "output/chaos-cult/cards/strategy_ploys/chaos-cult-fervent-onslaught-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/strategy_ploys/chaos-cult-fervent-onslaught-front.jpg": "bfc34d07d3cd95df096c11fc5887b6f293a186c0360cb80c8c65ba5947053e81",
+        "output/chaos-cult/cards/strategy_ploys/chaos-cult-fervent-onslaught-front.jpg": "80d937898524d5e0bd0198cdc6c9863b6baf16544d65bca191f43bdaafb23f13",
         "output/chaos-cult/cards/strategy_ploys/chaos-cult-sickening-aura-back.jpg": "560496b3b1fb66664ed1559dccf1acdee8636a9f5950080176c7c52d039bb93d",
-        "output/chaos-cult/cards/strategy_ploys/chaos-cult-sickening-aura-front.jpg": "e85aeacc8dde77de4381a69acba93359d239c699936ea1fe169e01000b5af76f",
+        "output/chaos-cult/cards/strategy_ploys/chaos-cult-sickening-aura-front.jpg": "ed69d919bad0271ad6503b627ff13f53b61dd847d70ac20eb09e296582928808",
         "output/chaos-cult/cardbox/chaos-cult-card-box-texture.jpg": "e5b3a33b373bf5736843cc6df560353f56534b3070c4e3ccd834fca3e9e8c06a",
-        "output/chaos-cult/cardbox/chaos-cult-card-box.obj": "094d162a26a5626f427ce0f06ef87394b93f6ddae867a3b629c60d5e7e8fb2dd",
+        "output/chaos-cult/cardbox/chaos-cult-card-box.obj": "a0b293966a3c73c89ca2ec709f4f98b133fad97b48b5e8c6b6f629e11a822a52",
         "output/chaos-cult/dice/chaos-cult-dice-dark.jpg": "4261a69c3ef16c141ae6b6bec2c9758c5d6ed14eadbe51fd4f06f0e53b5c33cd",
         "output/chaos-cult/dice/chaos-cult-dice-light.jpg": "e4675d8c4b80fb9cb796e60b75573eb843aecb663e87a6a81ac0fb4b08d75cae",
-        "output/chaos-cult/data/chaos-cult-team-data.json": "52f00f9a0071d6e40dd2a549bc6e18ef4023a28ee1c146d7f508c8a0dbb7cabf",
+        "output/chaos-cult/data/chaos-cult-team-data.json": "7cfaea0a85a7686c690afcdc41e1761d9f856308ade4714c6282c99f40d8b507",
         "config/defaults/tts-script/bag-of-bags-reload-script.lua": "0568079805699a7d3b5f6e93807c0420a7c9fe2c3b297f2273f4dcc4e2aea2b0",
-        "config/defaults/tts-script/datacard-load-stats.lua": "e163a1c2bbf015020a7ffe5ee861e9e78e7127ed99661187805c247862108260",
+        "config/defaults/tts-script/datacard-load-stats.lua": "5cba86090bc9e754b1eed24fb79f8596a9128e2530b25e966035c7d2862da71d",
         "config/defaults/tts-script/display-table-manager-script.lua": "846de299f8e2c925e63cc77c4991fedd07ae75e9bde375f3b3c991c8730b891b",
-        "config/defaults/tts-script/faction-rule-chapter-tactics.lua": "c906742268076fb91f7cb4a92c6b588e1122ccddb692688f635c8dd4f7110ad0",
-        "config/defaults/tts-script/intermediate-updater.lua": "1a2d6dbc1a8c9c57ba6a3e7a3d4bc4b7a38a6c242a93f6ef3dae698123384d35",
+        "config/defaults/tts-script/faction-rule-chapter-tactics.lua": "6bf2c4ebd60f26136676361565e39fc3b84cc17c372b743b25b1140d8e621321",
+        "config/defaults/tts-script/intermediate-updater.lua": "4c6490cce9b4ba5fe73c9241fb0236042c8cc807054a0235386a08325d049f90",
         "config/defaults/tts-script/ktui-extender-modelscript.lua": "efaa258acaadc765e64e274a97c327161d6d9f3f1068582b8e097bdbb87318f7",
-        "config/defaults/tts-script/ktui-extension.lua": "3e7ec3dad8556d351dcb9a7fc399592f582b08434bc22ed45b6735cafabfad9b",
-        "config/defaults/tts-script/move-tool.lua": "68059b5fd1b60ab7037930223b7d64863c0619e12719d1866853b010c651b34e",
-        "config/defaults/tts-script/single-object-updater.lua": "3613b85169e986a8e50ebe221482079e27c18037e3f48920aa0f7e138c0ccacc",
-        "config/defaults/tts-script/sprint-movement-tool.lua": "c0b96cbf193785c64dc6cb4bb90b4730d872214581c3973e9fbf30a01e8c5fd8",
-        "config/defaults/tts-script/team-spawner-clean-script.lua": "12457bff3961eee2293c42d81cf4f4eb8b103177245a1ab8b46fd65da40672a2",
+        "config/defaults/tts-script/ktui-extension.lua": "e0593c195f6be6261ccb9e6d6a5d7913fa007665018882e99a8c58860f2cb795",
+        "config/defaults/tts-script/move-tool.lua": "f01dfdd10b6646b468ea803d5fbe58d2f7206e9167cb43b1c61f8ad7da159820",
+        "config/defaults/tts-script/single-object-updater.lua": "a9910edf63b2c609b0cde8f738fb3f6f071569b8eb44f4403a130890c310634f",
+        "config/defaults/tts-script/sprint-movement-tool.lua": "dcb1332d67b9001fbb8970685931108b4ae585c0f78550e31de8a177f9628033",
+        "config/defaults/tts-script/team-spawner-clean-script.lua": "36e044f8c33674ec91d458c232f7b7afcf6f9be2fa493183e7abcad4326d8aac",
         "config/defaults/tts-script/team-spawner-script.lua": "a51ff45c8622923db909fb465781801511f235412f099f83dff728d4027650db",
         "config/defaults/tts-script/tts-update-rules-in-box-script.lua": "84f7f9b260f4e4968d208953b534bdbb7ab0b2f475e13264a2407f6c4d4d2b03",
         "config/defaults/tts-image/default-icon.png": "892aff2628b9685c813e77be05c66afc1dc4247bc1dc9ce6fe54f006c2608271",
         "config/defaults/tts-image/spawner-token.png": "61903b093f01d834f5e4c4c069b1353ecf7d29f012fef914b3027266816d8a6b",
-        "config/defaults/tts-token/square-bag-mesh.obj": "7ac7494c9641babc1f89e53053206d677b0792cbc10b8d960fa89383f44dafeb",
+        "config/defaults/tts-token/square-bag-mesh.obj": "fff481f0813ad7650a2ab958e6bd65694b9c78090222ba02c95a3e66ac5e68dc",
         "config/defaults/tts-token/template-diamond-cutter.png": "719f57ba2b86494be454a6d3d25d8567dde974a915f3dde5ddc0e2d8dafaa1a5",
         "config/defaults/tts-token/template-octagon-cutter.png": "944632aeacab978293ae57758b63086166c5fbaf3b845f48b3dd61db67d5c076",
         "config/defaults/tts-token/template-operative-cutter.png": "0e698ddd403d7f0e84f200eb42af73f5249a9c5539d773298ff4c700ac9fe153",
         "config/defaults/tts-token/template-round-cutter.png": "6564e1451c9a135a1c756fd94cde1c71e373e3fa677b51bba9d4bbe9e795d544",
         "config/defaults/tts-token/token-bag-script.lua": "1659887e0fbfb9e3ebbc1aa5f3df8e1ffd89ee192be24d2dd1f02fcb0407e486",
         "config/defaults/tts-token/token-bg-sample.png": "f9f90664c7f1c877c6f050f6e85babde6523cdc0aed9c77de8c09214f44ee109",
-        "config/defaults/tts-token/token-mesh.obj": "381bf5e083c56c569ee9eb6d48eb847bf94e4fe338a01afaae8bc8e77144e1cc"
+        "config/defaults/tts-token/token-mesh.obj": "243fa6ef441ec24211b6ed999a99e1e597f50cfa61db16e441a954a945a6a118"
       }
     },
     "front_end": {
@@ -622,7 +620,7 @@
           "modified": "2026-07-06T16:10:33.128388+00:00"
         },
         "cards": {
-          "hash": "b49e5052284432c3d7b4fff28e69a9d26e61c1241770b8493f0f8fdf1be2f6e6",
+          "hash": "52965876b036d4ef89514a9f3b7340a51704e7b9327f29f19a73ce8d4181595f",
           "outputs": [
             "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card1_landscape.pdf",
             "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card2_landscape.pdf",
@@ -657,237 +655,237 @@
             "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page08_card3_portrait.pdf",
             "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page08_card4_portrait.pdf"
           ],
-          "modified": "2026-07-08T18:57:45.061315+00:00"
+          "modified": "2026-12-03T07:22:43.437627+00:00"
         }
       },
-      "completed": "2026-07-08T18:57:45.061373+00:00"
+      "completed": "2026-12-03T07:22:43.437647+00:00"
     },
     "build_structure": {
       "outputs": {
         "structure": {
           "path": "layers/warcom/structure/chaos-cult-structure.json",
-          "hash": "28f3c6d174a3e5ac708b68d86376841f67e79e914b0b8e39758ed28834ccd07d",
-          "modified": "2026-07-12T18:42:01.610161+00:00"
+          "hash": "953db5ce87fa334f3260774ab5fd200d36b790ac73998cd1476d10b73f0f7e61",
+          "modified": "2026-12-03T08:07:38.741789+00:00"
         }
       },
       "inputs": {
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card1_landscape.pdf": "979c3ae21c46d7603b2faf545e1b1c1866510a9277521b03a287ba4c92bb81ad",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card2_landscape.pdf": "4f95e725807074695dcff9be530a6640f7d78111b10acccb6314fc663f9553a5",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card3_landscape.pdf": "8cd911c2dc0410ac3ef3fff7fe0cd5f7320620a95e7d0f17410c00baa16ba3c6",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card4_landscape.pdf": "64f499ed636a5aeca11fe3bc8b14b9523873639b129f224eb861301a51ea52b4",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page02_card1_landscape.pdf": "958597326506e45b9e5afccb4569f2604cdcca6b4109e2c6016d9e872c506bca",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page02_card2_landscape.pdf": "f55939b6266ed0e7a47401fd02e4a6ee24a106b47e2bfceb675e2bf017a42bfc",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page02_card3_landscape.pdf": "0beca402f9929a0ae823f284b3510812918ddc0c9363b5b188cc5f42a90f8a04",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page02_card4_landscape.pdf": "e964abe9e15dae39afe046e4c0fcd29bce598b8fa6f1481d956e6863c7f2bd8a",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page03_card1_portrait.pdf": "11fcaa714e9bf4334bedda21f2b7f9a25cd63f9659019d5d8a38dc4b12907f06",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page03_card2_portrait.pdf": "46ce3af97d83e771d339295527581f024cd35d95dfc59794cfbf9fda404597e6",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page03_card3_portrait.pdf": "5ab3846d68c01b493353b049080a2aad81b9fc5ec70ae670c9bd75f222e88e6e",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page03_card4_portrait.pdf": "91793af05ee73901c735a265350e09c54aeed4b282c66169fec04df49c61057d",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page04_card1_portrait.pdf": "1a39a6f165a2f82feaf5e6c511055981b1a78675a8aca6f6c9646a2bfec13629",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page04_card2_portrait.pdf": "e2235e59c4c3595e7bbdbc66cf910a071cddd8fceabbc592197d16efb0f8696d",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page04_card3_portrait.pdf": "c185adc10b03f586f58b746ba6a80b72b1ff20fe43178964eaa1fd982eeb20b6",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page04_card4_portrait.pdf": "b840f7214645aa27f2fde7d01d5a427e5b07e2c265d6db0c81e5ceb2944a791d",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page05_card1_portrait.pdf": "dc426e65a29d4b528c8e5199091dfa2dc2ed0e2a1bbce05a8af08689aabed7b8",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page05_card2_portrait.pdf": "100a03cfccdf7a56f46e963acb3e38f18fcf0e5e5cea4deb34a5cd920dc3f4be",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page05_card3_portrait.pdf": "5c82e4ba43b8d64f86ef83fff5851fa66067f6ea6b4bcd5538d58e19351b6716",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page05_card4_portrait.pdf": "065f5b1c1fbe506f278613a46545578f4653265829a916f9388d26ab47204172",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page06_card1_portrait.pdf": "db414ae31f3161ca46c3c42bd98c35e22d8f07bd70c268ade7d0e7d331af0218",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page06_card2_portrait.pdf": "a519049edced77fe6991d122378e10e39b4370323c3b710a3e7471cc69326a19",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page06_card3_portrait.pdf": "fca27d4913cf1537fb23da8486c3c343cf9b7936c08e6c15686ae8895b254575",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page06_card4_portrait.pdf": "bcc714e856fc0a8c47c67fc935171b5e11e38fed26f016ba4d5ff7f85b5dbe63",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page07_card1_portrait.pdf": "02a9f15b639bde1cf3fb6ee27ef4b1faa4b03a7c71b838065049b91964df06bf",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page07_card2_portrait.pdf": "56cb04b6f7ac73e5be2c2b787b4a8d597316e8db6288eca4c53f3ff7e3c6bd59",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page07_card3_portrait.pdf": "9d0268e4f4aa484a7e5b3f3af20d3aa9c3346a50533006e41bec58e3d272c87e",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page07_card4_portrait.pdf": "a14374c73233622b1f79b00a8dd526cbb16bd1c6949b2f575878af6cb75d60f4",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page08_card1_portrait.pdf": "5e83a0c30ffd5b44dc2c8e7bb41fcbda7629df9a456cf269167aa473f92c6a0f",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page08_card2_portrait.pdf": "dc09d80963599c69697c7a39fc9fa119a49dcd9d5fca3a7c2ab077f459673c68",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page08_card3_portrait.pdf": "492c6f8c5057363891082ce93da56a6065e5411c1848fba629d7172ce13d43fc",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page08_card4_portrait.pdf": "f85a563655d44eb26d0ac599dba2552f21ba064e9b4ef5d7115278c393669a41"
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card1_landscape.pdf": "f69a633b741ea4c2a1ebf534cd154b282fc1c659371a5be11712ee891699bfb5",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card2_landscape.pdf": "f8a5cc22415f7406afb6ff212587262acf53368e52e93e67fb0089b3ae8735ee",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card3_landscape.pdf": "3d7185a603c2bc429776badd4110bd703b2c58b11d8c6523b77e50d02ab682c8",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card4_landscape.pdf": "fa0561abb2a195c06975451f47681509f33e8300a5646c7b6a2e4f7b111621d2",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page02_card1_landscape.pdf": "61242730d8093ce1d2b4b3bce59fb0e53aed32fcc707427adbe79ad5ba143ce2",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page02_card2_landscape.pdf": "4af446feb427d890459a35fb27aefded55af1a41ea9558533fd1d8226679ee69",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page02_card3_landscape.pdf": "ddaa24581cd294d7802e48e298f576632fdb5e1ce8c6beef01867f02f7430d64",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page02_card4_landscape.pdf": "0eec9e494f718b29c159c7be1127ced52f57e1c06b9eda6ff79c1f540b09079d",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page03_card1_portrait.pdf": "263c0901937309b3e10e054c07ddd0dfefd5c62952ec6cd008f823e500ef3ebe",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page03_card2_portrait.pdf": "6be4e5a60701d80b5eebc8271d6ec6b706f6245f8d150a12115fd0373b45b9d0",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page03_card3_portrait.pdf": "cbeb8856606a11372e3cc3c24840ef64e28bef80ce702c3fa6d271db0eb18efc",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page03_card4_portrait.pdf": "eab0524c114b0641ba5a30558aeaa1371fdd04e8c9e050b790ea255805c74360",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page04_card1_portrait.pdf": "9e4fc2cd10abe56941f631fc96c9765aa70a51378974e3de4e625b151beddcab",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page04_card2_portrait.pdf": "e4b28d5597ff9967eeee5e94a91c88e4d115d43ef8d0f4cbc57d40317ad48b40",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page04_card3_portrait.pdf": "9affca0f92cb7ff635b2d11dc54d308073caa1f27907b99685bef9e09beca2fa",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page04_card4_portrait.pdf": "a9e54f2a423276fec6778cbc027e33374df0659ab59e7cc3f7bcab2996f91be2",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page05_card1_portrait.pdf": "94f1c9dd38314d8ccec8f7945d7f6d3e2d64d1d1e4dbe1747a03157c46e8316f",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page05_card2_portrait.pdf": "8448ed409d95fc77de9bd6e967f87df57c047ba3cc2cff462d3c5f44371da873",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page05_card3_portrait.pdf": "b6d1df95f2fdbb4d6e75bdb73031ecb209695fa510dff1390c8a884342083bef",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page05_card4_portrait.pdf": "488c493cb7c586b658b18d7b98f52b97b1333859481e69ff0067f3571d628902",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page06_card1_portrait.pdf": "ff9d42a9a154e88b8c7e0c9471b38d7f8caa90babd2ec8f61d734215ac050ef5",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page06_card2_portrait.pdf": "c4368c40f3d096eda324274107111f9ea58d1301026178ee25f10e69f7b6c8b0",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page06_card3_portrait.pdf": "64718f13110b6df5f946c6f33bacc669981a2ed0aa0424a574185325f24777b6",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page06_card4_portrait.pdf": "9627e077a89642502a0ac32b7e7b3fc12e01d6ec74a9fda1dbc183a3c1117293",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page07_card1_portrait.pdf": "dbd3b510601e45cf57adbbdba5d834e9667d254b4f1ef90acf2f9cbe283801ff",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page07_card2_portrait.pdf": "61baf3922d84d4dc0156669ddbaf9576c85a36c4626e816f1511ddf308e3e762",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page07_card3_portrait.pdf": "61c1f2e70eae957cfe1f09d44e91cc2b9f3337d31ea49f54fe4dededdef4272e",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page07_card4_portrait.pdf": "508d2371c8e4ccd5bbe773267f75beb0d041f6af77e1505157794cef52680d35",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page08_card1_portrait.pdf": "68e1bf1bd5acd0aab16fd4eac2e7dcc3abd65dc3e2b15e9a97f1a0a289714f2a",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page08_card2_portrait.pdf": "43e6edbdfc5da016ee856467bb7e6bd37461494455192935583008559a5cac11",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page08_card3_portrait.pdf": "c5b90f019f99d24aecb595fc0b52e12a83badc7f4b8def3bba78dae0cfa603e4",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page08_card4_portrait.pdf": "782c78d10e5e888a3e76f20fc573b09ee661dfb3c4b8cf859905e3f05ff37053"
       },
-      "completed": "2026-07-12T18:42:01.957457+00:00"
+      "completed": "2026-12-03T08:07:38.761986+00:00"
     },
     "integrate_classified": {
       "outputs": {
         "manifest.json": {
           "path": "layers/integration/chaos-cult/manifest.json",
-          "hash": "28f3c6d174a3e5ac708b68d86376841f67e79e914b0b8e39758ed28834ccd07d",
-          "modified": "2026-07-12T19:06:35.552838+00:00"
+          "hash": "953db5ce87fa334f3260774ab5fd200d36b790ac73998cd1476d10b73f0f7e61",
+          "modified": "2026-12-03T08:07:49.032455+00:00"
         },
         "chaos-cult-datacard-cult-demagogue.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-datacard-cult-demagogue.pdf",
-          "hash": "9c492876b062f576fe0966d024fc00bd4947dd085809397764c99fef15c61995",
-          "modified": "2026-07-12T19:06:35.705257+00:00"
+          "hash": "e6bdac249c22807a0c0b0bc0f1f66827fadf7b9738a7756a88c2b92a1f3bfb34",
+          "modified": "2026-12-03T08:07:49.033341+00:00"
         },
         "chaos-cult-datacard-blessed-blade.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-datacard-blessed-blade.pdf",
-          "hash": "dfdf5a989ba17af1e503d515ba8a318e22b22680b9575e8bcc2692ec51e21c36",
-          "modified": "2026-07-12T19:06:35.901522+00:00"
+          "hash": "2433197c9c61b6fbf33548c94eb0c01b72f35000f5590dab2d981dd3d83bc621",
+          "modified": "2026-12-03T08:07:49.034225+00:00"
         },
         "chaos-cult-datacard-iconarch.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-datacard-iconarch.pdf",
-          "hash": "7a9faabecea9690a7718998d1f74668dea118de3cd4d6de1ffc9a2facb3704f8",
-          "modified": "2026-07-12T19:06:36.077897+00:00"
+          "hash": "b383f399c2138717ca56d2e5866d81474024209fff9387f5610572e2091906c4",
+          "modified": "2026-12-03T08:07:49.035080+00:00"
         },
         "chaos-cult-datacard-mindwitch.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-datacard-mindwitch.pdf",
-          "hash": "9c4df91542cc3aef5d35e8a312861806cea4a5eedfb1498468ffdd0170a46430",
-          "modified": "2026-07-12T19:06:36.142806+00:00"
+          "hash": "d09f1b1b9d5626b4d728a2b2b4920f1d0803ab23258ffd69a1e0250577acf44c",
+          "modified": "2026-12-03T08:07:49.036000+00:00"
         },
         "chaos-cult-datacard-chaos-devotee.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-datacard-chaos-devotee.pdf",
-          "hash": "a045bb32d7dea7bc8ceea13ca96726718595367ce980b0eb663c708092a095c4",
-          "modified": "2026-07-12T19:06:36.188610+00:00"
+          "hash": "af39b0b624f55a149c6e4c1f8642a58341255e6b993d0f2514c06975d402b5ac",
+          "modified": "2026-12-03T08:07:49.037012+00:00"
         },
         "chaos-cult-datacard-chaos-mutant.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-datacard-chaos-mutant.pdf",
-          "hash": "9742813c4013373d0f345a7ea0b1f7c245d2687034624307fe1409084c000f4f",
-          "modified": "2026-07-12T19:06:36.224408+00:00"
+          "hash": "4bd556671738b4e1b8344ab294800f5c4f3e2fc49242f9d519529c2edea8095f",
+          "modified": "2026-12-03T08:07:49.037957+00:00"
         },
         "chaos-cult-datacard-chaos-torment.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-datacard-chaos-torment.pdf",
-          "hash": "4401bfb07be077b0922f4aafc01d6eb5fc583d73237f7d856cc6081b3ae46c02",
-          "modified": "2026-07-12T19:06:36.251951+00:00"
+          "hash": "11f320143f6fb316916d29c1db82bfbd17d96a8bcdf46539cb10ac1e05733652",
+          "modified": "2026-12-03T08:07:49.039373+00:00"
         },
         "chaos-cult-equipment-baleful-script.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-equipment-baleful-script.pdf",
-          "hash": "74af357ecd1bc2fba299a8f325b6b155943f95592b074c188e33dd4d257ea298",
-          "modified": "2026-07-12T19:06:36.289132+00:00"
+          "hash": "5f4d57ebb990fad907c4c3dd256083d3a05acac1b866d5fec02d684fe332a6a2",
+          "modified": "2026-12-03T08:07:49.040143+00:00"
         },
         "chaos-cult-equipment-covert-guises.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-equipment-covert-guises.pdf",
-          "hash": "507f3fd3d31c8587d78eecebcf9aa0b5b450cc56dd94db66a132197707751f8d",
-          "modified": "2026-07-12T19:06:36.328084+00:00"
+          "hash": "70d8cfdcd567fdfe7d1639693b32280f4006d21724c1d4d06c16a958b028633b",
+          "modified": "2026-12-03T08:07:49.040799+00:00"
         },
         "chaos-cult-equipment-unholy-talisman.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-equipment-unholy-talisman.pdf",
-          "hash": "81d1be4aa466982701b598d5fdba2a50c1ae310b6f61a53cebc4462abffbae9e",
-          "modified": "2026-07-12T19:06:36.391283+00:00"
+          "hash": "1238124f222a786e2e6ff11f76d2de8ee43ff4513c068f5038b1254c0ab68ba6",
+          "modified": "2026-12-03T08:07:49.041730+00:00"
         },
         "chaos-cult-equipment-vile-blessing.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-equipment-vile-blessing.pdf",
-          "hash": "151c8769dcc085ea927a32486c89eac6186f3a5dc3d076a11c59fdd5282063f0",
-          "modified": "2026-07-12T19:06:36.433503+00:00"
+          "hash": "c4720f120c38eae384200dadfd7ab36611595f80cfe3c4461f15ff2662fe6d86",
+          "modified": "2026-12-03T08:07:49.042816+00:00"
         },
         "chaos-cult-faction-rule-accursed-gifts-1.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-1.pdf",
-          "hash": "200e366e09d9db4ac62cfe8409799d6c399424cc97df9fcc26d8a380e2d8718c",
-          "modified": "2026-07-12T19:06:36.451102+00:00"
+          "hash": "f3a65b6a0b0d860d02c1728686d8f5858a7ffd2419150bd4aaa7fbdb35be5a7e",
+          "modified": "2026-12-03T08:07:49.043545+00:00"
         },
         "chaos-cult-faction-rule-accursed-gifts-2.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-2.pdf",
-          "hash": "eba6473786f609fa9400cafe5a8c1487771ae6ad94e58a9359a5a4944f7812dd",
-          "modified": "2026-07-12T19:06:36.462953+00:00"
+          "hash": "6ed586aacc9cd3cda038145eb61897f7661467568de91067666079acf46b6b00",
+          "modified": "2026-12-03T08:07:49.044451+00:00"
         },
         "chaos-cult-faction-rule-accursed-gifts-3.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-3.pdf",
-          "hash": "1881b79407b5733b7317f1e047e9af9851904062b59c5d157d54729b574868d0",
-          "modified": "2026-07-12T19:06:36.472287+00:00"
+          "hash": "dd6738442a979a72b2f8cd6b6e09ee1f332a80ab2691d5a5c082dcb35c5c4328",
+          "modified": "2026-12-03T08:07:49.045666+00:00"
         },
         "chaos-cult-faction-rule-accursed-gifts-4.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-4.pdf",
-          "hash": "ffde1b07e8889e027c1b2b82bb8267ea62f587ed95f36619591dc220e93123a3",
-          "modified": "2026-07-12T19:06:36.481156+00:00"
+          "hash": "b00561b39e1d5515563a5aaee706c7adce77613add50b028a8677d0083b4aeca",
+          "modified": "2026-12-03T08:07:49.046405+00:00"
         },
         "chaos-cult-faction-rule-accursed-gifts-5.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-5.pdf",
-          "hash": "aee35c105673177f888fa1ce55f2258956be42759fb63d671a04e53e2aff1e79",
-          "modified": "2026-07-12T19:06:36.490391+00:00"
+          "hash": "07778a6993d75aea8d96ce2c40cac23dcdc8d876c97c20b417fb4fb6d162b8ca",
+          "modified": "2026-12-03T08:07:49.047555+00:00"
         },
         "chaos-cult-faction-rule-accursed-gifts-6.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-6.pdf",
-          "hash": "f013ae43e3abaa1f5a8164c46566d882e7f31b388e0206f3a92b0e90c4b7cda1",
-          "modified": "2026-07-12T19:06:36.499242+00:00"
+          "hash": "48032ad071658ee8ba9555f3367e9c5e378c95fe99954f3f685db1cb841b8214",
+          "modified": "2026-12-03T08:07:49.048547+00:00"
         },
         "chaos-cult-faction-rule-accursed-gifts-7.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-faction-rule-accursed-gifts-7.pdf",
-          "hash": "e8e90dce7778fded30b2f9fff759c13376b1ac0819b61198af7f5a3babd7d1bf",
-          "modified": "2026-07-12T19:06:36.508140+00:00"
+          "hash": "1d93819ed841131c9cab9c48bd093b0dcc6e289ab4bd070faf855927938138e4",
+          "modified": "2026-12-03T08:07:49.049248+00:00"
         },
         "chaos-cult-faction-rule-mutation.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-faction-rule-mutation.pdf",
-          "hash": "6d46639e2a6cf6b8a73a5831d4e28fd9ca43d84bb819445a055b5875cf5f1b62",
-          "modified": "2026-07-12T19:06:36.517824+00:00"
+          "hash": "6f6b6977826d07614eaf22ff83e08dc424ff12e34c505041edcaaf85fe70ba4d",
+          "modified": "2026-12-03T08:07:49.050409+00:00"
         },
         "chaos-cult-firefight-ploy-faithful-follower.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-firefight-ploy-faithful-follower.pdf",
-          "hash": "2dcf5a0038c1dadaae703d400a0a7bfa31d6cdd2c6ae1316d2f8315fd718fb80",
-          "modified": "2026-07-12T19:06:36.527051+00:00"
+          "hash": "42d7680d24a598c6bf8f887a0d8a9e48b4d11fcafef969ca33c39fe98b49ddc7",
+          "modified": "2026-12-03T08:07:49.051546+00:00"
         },
         "chaos-cult-firefight-ploy-abhorrent-mutation.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-firefight-ploy-abhorrent-mutation.pdf",
-          "hash": "01daa0f6526888988d4898aa528781e33858e31e0d9662baa687646831eb41cd",
-          "modified": "2026-07-12T19:06:36.535775+00:00"
+          "hash": "a83779c621f579ece757eec4de753b9566e9a1211a696ecb15b60e7f3a20d8e2",
+          "modified": "2026-12-03T08:07:49.052390+00:00"
         },
         "chaos-cult-firefight-ploy-frenzied-demise.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-firefight-ploy-frenzied-demise.pdf",
-          "hash": "885810475e838e7c42b5ddf5f5ace183c1373dfd5f08594e0ca86739ae19ba5f",
-          "modified": "2026-07-12T19:06:36.545043+00:00"
+          "hash": "711401534e35d7dd9d6966e9d7c742b1a52200f9df26ab0bda37b61a7bd30bac",
+          "modified": "2026-12-03T08:07:49.053091+00:00"
         },
         "chaos-cult-firefight-ploy-unleash-the-daemon.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-firefight-ploy-unleash-the-daemon.pdf",
-          "hash": "649b34032e6d08bffe6a1c83bd0c1614989c6d5c68bc401adf824073e61b0219",
-          "modified": "2026-07-12T19:06:36.554255+00:00"
+          "hash": "c3819fc6d75233ca8bf983aa411ea62984ec843bdc09c4861e1fa76cd2046c76",
+          "modified": "2026-12-03T08:07:49.053996+00:00"
         },
         "chaos-cult-operatives-selection-operative-selection.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-operatives-selection-operative-selection.pdf",
-          "hash": "efc83077e44f499978b8d5304ad28601659908a2ff7534bd5a6fe6894ce90765",
-          "modified": "2026-07-12T19:06:36.563738+00:00"
+          "hash": "7ed5ffd506bde0de727875084850128b5408095b614a5bced23f10c6e2161212",
+          "modified": "2026-12-03T08:07:49.055725+00:00"
         },
         "chaos-cult-strategy-ploy-exaltation-in-pain.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-strategy-ploy-exaltation-in-pain.pdf",
-          "hash": "edb96ef46cf42280971731ee14d9fffcd0bcf5bef629e9a9b4b0c09fb6495d14",
-          "modified": "2026-07-12T19:06:36.573188+00:00"
+          "hash": "c8af4ffd4eb4ede48258de191d52490eb584e683f9fdb82ef249fe63a429fb23",
+          "modified": "2026-12-03T08:07:49.056607+00:00"
         },
         "chaos-cult-strategy-ploy-fervent-onslaught.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-strategy-ploy-fervent-onslaught.pdf",
-          "hash": "24f9372ad149b7c14c716155bd3d92cbee98067f794c6aabca620da1edb09600",
-          "modified": "2026-07-12T19:06:36.582986+00:00"
+          "hash": "91452285ee4349c0b327ea51e5ead754c5558167f0cd9f29db2d6529704a8124",
+          "modified": "2026-12-03T08:07:49.057378+00:00"
         },
         "chaos-cult-strategy-ploy-creatures-of-nightmare.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-strategy-ploy-creatures-of-nightmare.pdf",
-          "hash": "37c6dce07cb556ac328e2f278de6468e633acae826a3a2ad390fb2a9d22f4990",
-          "modified": "2026-07-12T19:06:36.592362+00:00"
+          "hash": "4a94e35dd3967931d13e94f6fc839c9a7ed1b3e9bef1adad9dbdc4f5ba8631c5",
+          "modified": "2026-12-03T08:07:49.058760+00:00"
         },
         "chaos-cult-strategy-ploy-sickening-aura.pdf": {
           "path": "layers/integration/chaos-cult/chaos-cult-strategy-ploy-sickening-aura.pdf",
-          "hash": "f64bd570d3884bb4b097f78673da9da5d77866379c7e9d002f18beaffefafdb4",
-          "modified": "2026-07-12T19:06:36.601077+00:00"
+          "hash": "e42c63746472142e13df90881c6e577fb5b1cd5f7bc3019763a8bc644bde8825",
+          "modified": "2026-12-03T08:07:49.059390+00:00"
         }
       },
       "inputs": {
-        "layers/warcom/structure/chaos-cult-structure.json": "28f3c6d174a3e5ac708b68d86376841f67e79e914b0b8e39758ed28834ccd07d",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card1_landscape.pdf": "979c3ae21c46d7603b2faf545e1b1c1866510a9277521b03a287ba4c92bb81ad",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card2_landscape.pdf": "4f95e725807074695dcff9be530a6640f7d78111b10acccb6314fc663f9553a5",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card3_landscape.pdf": "8cd911c2dc0410ac3ef3fff7fe0cd5f7320620a95e7d0f17410c00baa16ba3c6",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card4_landscape.pdf": "64f499ed636a5aeca11fe3bc8b14b9523873639b129f224eb861301a51ea52b4",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page02_card1_landscape.pdf": "958597326506e45b9e5afccb4569f2604cdcca6b4109e2c6016d9e872c506bca",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page02_card2_landscape.pdf": "f55939b6266ed0e7a47401fd02e4a6ee24a106b47e2bfceb675e2bf017a42bfc",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page02_card3_landscape.pdf": "0beca402f9929a0ae823f284b3510812918ddc0c9363b5b188cc5f42a90f8a04",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page02_card4_landscape.pdf": "e964abe9e15dae39afe046e4c0fcd29bce598b8fa6f1481d956e6863c7f2bd8a",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page07_card3_portrait.pdf": "9d0268e4f4aa484a7e5b3f3af20d3aa9c3346a50533006e41bec58e3d272c87e",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page07_card4_portrait.pdf": "a14374c73233622b1f79b00a8dd526cbb16bd1c6949b2f575878af6cb75d60f4",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page08_card1_portrait.pdf": "5e83a0c30ffd5b44dc2c8e7bb41fcbda7629df9a456cf269167aa473f92c6a0f",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page08_card2_portrait.pdf": "dc09d80963599c69697c7a39fc9fa119a49dcd9d5fca3a7c2ab077f459673c68",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page03_card2_portrait.pdf": "46ce3af97d83e771d339295527581f024cd35d95dfc59794cfbf9fda404597e6",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page03_card3_portrait.pdf": "5ab3846d68c01b493353b049080a2aad81b9fc5ec70ae670c9bd75f222e88e6e",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page03_card4_portrait.pdf": "91793af05ee73901c735a265350e09c54aeed4b282c66169fec04df49c61057d",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page04_card1_portrait.pdf": "1a39a6f165a2f82feaf5e6c511055981b1a78675a8aca6f6c9646a2bfec13629",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page04_card2_portrait.pdf": "e2235e59c4c3595e7bbdbc66cf910a071cddd8fceabbc592197d16efb0f8696d",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page04_card3_portrait.pdf": "c185adc10b03f586f58b746ba6a80b72b1ff20fe43178964eaa1fd982eeb20b6",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page04_card4_portrait.pdf": "b840f7214645aa27f2fde7d01d5a427e5b07e2c265d6db0c81e5ceb2944a791d",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page05_card1_portrait.pdf": "dc426e65a29d4b528c8e5199091dfa2dc2ed0e2a1bbce05a8af08689aabed7b8",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page05_card2_portrait.pdf": "100a03cfccdf7a56f46e963acb3e38f18fcf0e5e5cea4deb34a5cd920dc3f4be",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page06_card3_portrait.pdf": "fca27d4913cf1537fb23da8486c3c343cf9b7936c08e6c15686ae8895b254575",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page06_card4_portrait.pdf": "bcc714e856fc0a8c47c67fc935171b5e11e38fed26f016ba4d5ff7f85b5dbe63",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page07_card1_portrait.pdf": "02a9f15b639bde1cf3fb6ee27ef4b1faa4b03a7c71b838065049b91964df06bf",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page07_card2_portrait.pdf": "56cb04b6f7ac73e5be2c2b787b4a8d597316e8db6288eca4c53f3ff7e3c6bd59",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page03_card1_portrait.pdf": "11fcaa714e9bf4334bedda21f2b7f9a25cd63f9659019d5d8a38dc4b12907f06",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page05_card3_portrait.pdf": "5c82e4ba43b8d64f86ef83fff5851fa66067f6ea6b4bcd5538d58e19351b6716",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page05_card4_portrait.pdf": "065f5b1c1fbe506f278613a46545578f4653265829a916f9388d26ab47204172",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page06_card1_portrait.pdf": "db414ae31f3161ca46c3c42bd98c35e22d8f07bd70c268ade7d0e7d331af0218",
-        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page06_card2_portrait.pdf": "a519049edced77fe6991d122378e10e39b4370323c3b710a3e7471cc69326a19"
+        "layers/warcom/structure/chaos-cult-structure.json": "953db5ce87fa334f3260774ab5fd200d36b790ac73998cd1476d10b73f0f7e61",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card1_landscape.pdf": "f69a633b741ea4c2a1ebf534cd154b282fc1c659371a5be11712ee891699bfb5",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card2_landscape.pdf": "f8a5cc22415f7406afb6ff212587262acf53368e52e93e67fb0089b3ae8735ee",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card3_landscape.pdf": "3d7185a603c2bc429776badd4110bd703b2c58b11d8c6523b77e50d02ab682c8",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page01_card4_landscape.pdf": "fa0561abb2a195c06975451f47681509f33e8300a5646c7b6a2e4f7b111621d2",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page02_card1_landscape.pdf": "61242730d8093ce1d2b4b3bce59fb0e53aed32fcc707427adbe79ad5ba143ce2",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page02_card2_landscape.pdf": "4af446feb427d890459a35fb27aefded55af1a41ea9558533fd1d8226679ee69",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page02_card3_landscape.pdf": "ddaa24581cd294d7802e48e298f576632fdb5e1ce8c6beef01867f02f7430d64",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page02_card4_landscape.pdf": "0eec9e494f718b29c159c7be1127ced52f57e1c06b9eda6ff79c1f540b09079d",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page07_card3_portrait.pdf": "61c1f2e70eae957cfe1f09d44e91cc2b9f3337d31ea49f54fe4dededdef4272e",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page07_card4_portrait.pdf": "508d2371c8e4ccd5bbe773267f75beb0d041f6af77e1505157794cef52680d35",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page08_card1_portrait.pdf": "68e1bf1bd5acd0aab16fd4eac2e7dcc3abd65dc3e2b15e9a97f1a0a289714f2a",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page08_card2_portrait.pdf": "43e6edbdfc5da016ee856467bb7e6bd37461494455192935583008559a5cac11",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page03_card2_portrait.pdf": "6be4e5a60701d80b5eebc8271d6ec6b706f6245f8d150a12115fd0373b45b9d0",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page03_card3_portrait.pdf": "cbeb8856606a11372e3cc3c24840ef64e28bef80ce702c3fa6d271db0eb18efc",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page03_card4_portrait.pdf": "eab0524c114b0641ba5a30558aeaa1371fdd04e8c9e050b790ea255805c74360",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page04_card1_portrait.pdf": "9e4fc2cd10abe56941f631fc96c9765aa70a51378974e3de4e625b151beddcab",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page04_card2_portrait.pdf": "e4b28d5597ff9967eeee5e94a91c88e4d115d43ef8d0f4cbc57d40317ad48b40",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page04_card3_portrait.pdf": "9affca0f92cb7ff635b2d11dc54d308073caa1f27907b99685bef9e09beca2fa",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page04_card4_portrait.pdf": "a9e54f2a423276fec6778cbc027e33374df0659ab59e7cc3f7bcab2996f91be2",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page05_card1_portrait.pdf": "94f1c9dd38314d8ccec8f7945d7f6d3e2d64d1d1e4dbe1747a03157c46e8316f",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page05_card2_portrait.pdf": "8448ed409d95fc77de9bd6e967f87df57c047ba3cc2cff462d3c5f44371da873",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page06_card3_portrait.pdf": "64718f13110b6df5f946c6f33bacc669981a2ed0aa0424a574185325f24777b6",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page06_card4_portrait.pdf": "9627e077a89642502a0ac32b7e7b3fc12e01d6ec74a9fda1dbc183a3c1117293",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page07_card1_portrait.pdf": "dbd3b510601e45cf57adbbdba5d834e9667d254b4f1ef90acf2f9cbe283801ff",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page07_card2_portrait.pdf": "61baf3922d84d4dc0156669ddbaf9576c85a36c4626e816f1511ddf308e3e762",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page03_card1_portrait.pdf": "263c0901937309b3e10e054c07ddd0dfefd5c62952ec6cd008f823e500ef3ebe",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page05_card3_portrait.pdf": "b6d1df95f2fdbb4d6e75bdb73031ecb209695fa510dff1390c8a884342083bef",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page05_card4_portrait.pdf": "488c493cb7c586b658b18d7b98f52b97b1333859481e69ff0067f3571d628902",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page06_card1_portrait.pdf": "ff9d42a9a154e88b8c7e0c9471b38d7f8caa90babd2ec8f61d734215ac050ef5",
+        "layers/warcom/extracted/chaos-cult/cards/chaos-cult_page06_card2_portrait.pdf": "c4368c40f3d096eda324274107111f9ea58d1301026178ee25f10e69f7b6c8b0"
       },
-      "completed": "2026-07-12T19:06:36.932679+00:00"
+      "completed": "2026-12-03T08:07:49.083711+00:00"
     },
     "extract_artwork": {
       "outputs": {},

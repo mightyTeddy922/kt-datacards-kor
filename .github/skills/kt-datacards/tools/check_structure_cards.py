@@ -1,4 +1,4 @@
-"""Check: every datacards operative in structure.json has a corresponding front/back image.
+"""Check: every datacards operative in manifest.json has a corresponding front/back image.
 
 Catches step-2 vs. step-4 drift (operative classified but image not generated, or
 vice versa). For paired entries (type='both'), both front and back must exist.
@@ -40,7 +40,7 @@ def main() -> int:
         if not team_dir.is_dir():
             continue
         team = team_dir.name
-        data = load_json(team_dir / "structure.json")
+        data = load_json(team_dir / "manifest.json")
         if not data:
             continue
         checked_teams += 1
@@ -81,8 +81,11 @@ def main() -> int:
                         drift.append((team, name, f"missing {side}.jpg (looked up key `{lookup_key}`)"))
 
     print(f"Checked {checked_teams} teams")
+    if not checked_teams:
+        print("FAIL  No integration manifests found")
+        return 1
     if not drift:
-        print("PASS  Every structure.json datacard entity has its expected card image(s)")
+        print("PASS  Every manifest.json datacard entity has its expected card image(s)")
         return 0
 
     print(f"FAIL  {len(drift)} drift(s):")

@@ -8,7 +8,7 @@ from pathlib import Path
 # This file lives at .github/skills/kt-datacards/tools/_common.py
 PROJECT_ROOT = Path(__file__).resolve().parents[4]
 OUTPUT_DIR = PROJECT_ROOT / "output"
-CLASSIFIED_DIR = PROJECT_ROOT / "layers" / "kt-app" / "classified"
+CLASSIFIED_DIR = PROJECT_ROOT / "layers" / "integration"
 
 
 def team_dirs() -> list[Path]:
