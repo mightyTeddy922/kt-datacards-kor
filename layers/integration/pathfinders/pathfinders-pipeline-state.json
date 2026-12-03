@@ -1,52 +1,52 @@
 {
   "team": "pathfinders",
   "pipeline_version": "2.0",
-  "last_updated": "2026-12-03T07:42:21.036528+00:00",
+  "last_updated": "2026-12-03T08:07:55.757280+00:00",
   "steps": {
     "content_analysis": {
       "outputs": {
         "content.json": {
           "path": "layers/integration/pathfinders/content/pathfinders-content.json",
           "hash": "2daf9d105899a4e9ac7036f0a42e0333634c4b5ebe7c383675f6569452bb45c2",
-          "modified": "2026-12-03T07:24:36.843397+00:00"
+          "modified": "2026-12-03T08:07:55.724690+00:00"
         }
       },
-      "completed": "2026-12-03T07:24:36.865635+00:00",
+      "completed": "2026-12-03T08:07:55.757155+00:00",
       "inputs": {
         "layers/integration/pathfinders/manifest.json": "0efa57575787140bc1cab67282f0b705aa9b5ff23d66832c78776e81af63574f",
         "config/team-config.yaml": "f519a4a58a2c96dcda0d1bf7cbb5f51e71f5194eb68396b61ad6697a5593e2d3",
-        "layers/integration/pathfinders/pathfinders-datacard-assault-grenadier-pathfinder.pdf": "e50c1b76fcb6b04339004eda1b06db5a585a4d1ae4a38b8f9a5af5731273de12",
-        "layers/integration/pathfinders/pathfinders-datacard-blooded-pathfinder.pdf": "b9240d70146fbe08d41e9317336f5995fd45012f04e7794699c0a3e6dc4e7857",
-        "layers/integration/pathfinders/pathfinders-datacard-comms-specialist-pathfinder.pdf": "852df0efe9d8f88cda50007da04e1ee6a60cc2d2e8a4e163646d422ec8703523",
-        "layers/integration/pathfinders/pathfinders-datacard-drone-controller-pathfinder.pdf": "380942a2063ee18d3f9c6cd68a21ac25b582e993bfaf2a9e9d61eeb6d8495380",
-        "layers/integration/pathfinders/pathfinders-datacard-marksman-pathfinder.pdf": "d556e1971d1255fcdb6d99a67aa543395aa65064b7c9c5f1a1fdb9605616abbc",
-        "layers/integration/pathfinders/pathfinders-datacard-mb3-recon-drone.pdf": "2de0629f7f5e11b3d09a9b7a6dbcfbca2d914c62a342d51a2e96e95dbfc343c6",
-        "layers/integration/pathfinders/pathfinders-datacard-medical-technician-pathfinder.pdf": "e69eb30c7fa076b91ee5133aea00da0cf03c7ca65f3b2f232b3a785434977db0",
-        "layers/integration/pathfinders/pathfinders-datacard-mv1-gun-drone.pdf": "647c145436db1f384bb2304a1a79cbb2657033f5af8fe881831ac9647629d4dc",
-        "layers/integration/pathfinders/pathfinders-datacard-mv31-pulse-accelerator-drone.pdf": "18450070697719b8ec1763a2c4fa13b91adf0b1e5cdcaf38869ca67dd501c2c2",
-        "layers/integration/pathfinders/pathfinders-datacard-mv33-grav-inhibitor-drone.pdf": "8fb8a040af0d6b0d15c4f2073665d15a7c7daaae87ca6e0a4c9514715996a875",
-        "layers/integration/pathfinders/pathfinders-datacard-mv4-shield-drone.pdf": "bc88a9154e649d42b27c1c59464e59aaea18cbd0a58792b0b0df2baa49cc22d2",
-        "layers/integration/pathfinders/pathfinders-datacard-mv7-marker-drone.pdf": "743b92e1099088639b0dd7a40e78441ed4e41fb01395705440c24c967adfc757",
-        "layers/integration/pathfinders/pathfinders-datacard-shasla-pathfinder.pdf": "44883d598f644307a33b4ae8045cb2aa1fdf45390ed3ca587e6f25bc81e7752a",
-        "layers/integration/pathfinders/pathfinders-datacard-shasui-pathfinder.pdf": "6ed99ff291f9a263c3b8240b91a67081ad1c453c71ba078d58d3a17c5a37a217",
-        "layers/integration/pathfinders/pathfinders-datacard-transpectral-interference-pathfinder.pdf": "74a2af6573b8410a7eb422675fbcd5779904c5681d686a9ca6d46048da0cc5d2",
-        "layers/integration/pathfinders/pathfinders-datacard-weapons-expert-pathfinder.pdf": "018d19fada3836a7e3672282031649f48b2fff148cad9ab8380e9afb59739c2b",
-        "layers/integration/pathfinders/pathfinders-equipment-high-intensity-markerlight.pdf": "7cc4d5418f8a680cb462106f997af411c6d0a55cba2203451097f953c0135334",
-        "layers/integration/pathfinders/pathfinders-equipment-orbital-survey-uplink.pdf": "3ead10385a58b4bfd1e07cd615b66742ae9177136a96170d23c6fe63c502d3e4",
-        "layers/integration/pathfinders/pathfinders-equipment-photon-grenade.pdf": "e55884727fe22471cd299a62b6735ca267360edba16768cf4300c1d17ce6f57a",
-        "layers/integration/pathfinders/pathfinders-equipment-target-analysis-optic.pdf": "f1fe8ecbeaf2a8dbf29d3d4a33d03ce12e3d486e657092de01010a0dd70c6846",
-        "layers/integration/pathfinders/pathfinders-faction-rule-markerlights-2.pdf": "bb98947ad8a65c1b3779f69e2095c9e23f6f24a68335f5dac23b9bc25ba98bb9",
-        "layers/integration/pathfinders/pathfinders-faction-rule-markerlights.pdf": "d3c1b1d07092522e9af8663184edca6b37968f959b2786fc9b4b6255c4ae4793",
-        "layers/integration/pathfinders/pathfinders-firefight-ploy-a-worthy-cause.pdf": "3e5b7e55acf4cc6ad091392c44a5b04023f2c0994a60da935c34e43c3b71356d",
-        "layers/integration/pathfinders/pathfinders-firefight-ploy-point-blank-fusillade.pdf": "2ecfdae08541b8fd6a424a0a8ae652d32691c0a17644517e79735d04dadef5e2",
-        "layers/integration/pathfinders/pathfinders-firefight-ploy-saviour-protocols.pdf": "201b74507f68aee28ddaac346997073f00c402223840bfbfc4f23317bd9c7c3a",
-        "layers/integration/pathfinders/pathfinders-firefight-ploy-supporting-fire.pdf": "d772cc0982fd99748502ba810ac512d5c012ba003d1c0b8796212159e29504c2",
-        "layers/integration/pathfinders/pathfinders-operatives-selection-operative-selection.pdf": "8987d44eb903ec5105c1c178bc9dd15c6b503c94c51afd29b6ffafb7474ce2bc",
-        "layers/integration/pathfinders/pathfinders-strategy-ploy-bonded.pdf": "36896b34fbf14562a8220ef6c8dad59b411d4e4482c4625ecbee4eeeeb7e84e2",
-        "layers/integration/pathfinders/pathfinders-strategy-ploy-recon-sweep.pdf": "6d18c59e3753fd48f1f6f6d72f841d6a81817a5ee62631bafee8dd858599a6ed",
-        "layers/integration/pathfinders/pathfinders-strategy-ploy-suppressing-fire.pdf": "b315f3aded5a35f0df062b5e5a537a1366235cd183769fdf7a5add2065a918b9",
-        "layers/integration/pathfinders/pathfinders-strategy-ploy-take-cover.pdf": "1d5879bf8f50f96c8552aa2f17bcc1acc7b0c457030b44923e6520cf3c0efda5",
-        "layers/integration/pathfinders/pathfinders-token-guide-token-guide.pdf": "42d23af3d64fb24d5c515d2b3bfb5f992e14fa583d83d819879a6ae5ca23e7a2"
+        "layers/integration/pathfinders/pathfinders-datacard-assault-grenadier-pathfinder.pdf": "d510ce96e090699b0902b87f8e035ba4dbff75310ad162e788ccd4bfc1a39432",
+        "layers/integration/pathfinders/pathfinders-datacard-blooded-pathfinder.pdf": "85f1d3639ad3056fa6719a6b5bd3e6ce569b05adca9ec598e3f4d6c5c64e48ec",
+        "layers/integration/pathfinders/pathfinders-datacard-comms-specialist-pathfinder.pdf": "7b23d8afc974c56db8f650332efb171408a099ab3636025a573b8d37762acea8",
+        "layers/integration/pathfinders/pathfinders-datacard-drone-controller-pathfinder.pdf": "e1897959d5ad1839465c2212141775ff188e40e025a9924a61a152a18629e651",
+        "layers/integration/pathfinders/pathfinders-datacard-marksman-pathfinder.pdf": "e8677c5cb4f823d1c40bf0ca19f3b3347bd1aa8e5fd8ceff4223fe9bf7e98851",
+        "layers/integration/pathfinders/pathfinders-datacard-mb3-recon-drone.pdf": "b4ee6feabc68417577fd1802a68ddb67066687183b5f7520f151f85214afcb99",
+        "layers/integration/pathfinders/pathfinders-datacard-medical-technician-pathfinder.pdf": "9977b421d86aa4243a4e34f5eaf87974ee2fdb41ef16f9294f3c00b951c50e29",
+        "layers/integration/pathfinders/pathfinders-datacard-mv1-gun-drone.pdf": "c043df88c86908edb30657e533c10e8f6a0e847e0d7e4a0f3915f5e46078054d",
+        "layers/integration/pathfinders/pathfinders-datacard-mv31-pulse-accelerator-drone.pdf": "6325172cdf0c8d5856f99b310a69babf565a92f9c9ecf61ab248c6d96cc7f2fa",
+        "layers/integration/pathfinders/pathfinders-datacard-mv33-grav-inhibitor-drone.pdf": "e9e7a3e6653660a3d4a96f41849d6ab13b7131d739b0a1109bbfce139ebed4b1",
+        "layers/integration/pathfinders/pathfinders-datacard-mv4-shield-drone.pdf": "036c9481bb91bce6945e3d6f34bff1005ce9f388065e9620e49d255357333e8d",
+        "layers/integration/pathfinders/pathfinders-datacard-mv7-marker-drone.pdf": "78c6378c3c7f4087f0c8370f1f96a3c1c3af1fc3f592005630dc8a88552f21aa",
+        "layers/integration/pathfinders/pathfinders-datacard-shasla-pathfinder.pdf": "1cce2c7b71a04dcf949b633b60274e41c3df5e75af81d1a21b01ef417a3abca7",
+        "layers/integration/pathfinders/pathfinders-datacard-shasui-pathfinder.pdf": "bc47ed0f2c8218ccac64ba7b10bbc9ae74488b7cc8ee9c4822306d1f809c881f",
+        "layers/integration/pathfinders/pathfinders-datacard-transpectral-interference-pathfinder.pdf": "d75c203eca8c3c9d60073d660c7768523e4e92dbd57fad30dc87995eb8f45609",
+        "layers/integration/pathfinders/pathfinders-datacard-weapons-expert-pathfinder.pdf": "8f50db9e56e8958b604aabf200bb5c7a23f168bb144ec5041ca7d56c407c9cc5",
+        "layers/integration/pathfinders/pathfinders-equipment-high-intensity-markerlight.pdf": "c72327887e5e0ce8dd02ebf3acddcb5d9f02076b3f53b79def67e4aa30848893",
+        "layers/integration/pathfinders/pathfinders-equipment-orbital-survey-uplink.pdf": "d71a576942bf9e810bbc6d00b05f0234f5f43397bcb527482e8643bc4f6ac974",
+        "layers/integration/pathfinders/pathfinders-equipment-photon-grenade.pdf": "6e71f576d9d7157fdafdf793853177cb66cfc4a9e0da8c46f82ae57c68f14b77",
+        "layers/integration/pathfinders/pathfinders-equipment-target-analysis-optic.pdf": "cfc89b9f40c84dce39bc329b26a49a67aba69d35cdecda70539066af7af4e277",
+        "layers/integration/pathfinders/pathfinders-faction-rule-markerlights-2.pdf": "4e26539962669445970763ac39ca635845ad834358cb2fee73c8de78f1c87a81",
+        "layers/integration/pathfinders/pathfinders-faction-rule-markerlights.pdf": "62e35ea81ff4a2b77e35c35fc2a4441e721f4374c6a355050003c844c3e3e57f",
+        "layers/integration/pathfinders/pathfinders-firefight-ploy-a-worthy-cause.pdf": "c1295012676566bdba7ab85976c7de67747c50900211c005cc7cae299792097a",
+        "layers/integration/pathfinders/pathfinders-firefight-ploy-point-blank-fusillade.pdf": "773f138a251871410b39c03409f227aa0177c3a6c7b8b86af5c3b361c975faf2",
+        "layers/integration/pathfinders/pathfinders-firefight-ploy-saviour-protocols.pdf": "ae87a4dbea82ddf5d5374c6e580bba1b4cf1f6fc6014f79ba6c3465bf42072d7",
+        "layers/integration/pathfinders/pathfinders-firefight-ploy-supporting-fire.pdf": "7fba97e3041c8bb07f15e3a1f599aa13939595ca11820c33aeb5ecc50728cc30",
+        "layers/integration/pathfinders/pathfinders-operatives-selection-operative-selection.pdf": "b6118f4d98bf4826e995d9fe4fdb839defe692d3108842dd3dc20d8c76a7eaef",
+        "layers/integration/pathfinders/pathfinders-strategy-ploy-bonded.pdf": "1db14da3aab253923b9db268cc01fde9c8fba2f7a38d3ca61ff0559b7c29b72e",
+        "layers/integration/pathfinders/pathfinders-strategy-ploy-recon-sweep.pdf": "cbb2e2f11788e18a1beac618befb2e74e0fe666636f23afdc3fef6e3151a0fed",
+        "layers/integration/pathfinders/pathfinders-strategy-ploy-suppressing-fire.pdf": "14b69e81fcaa4e02e4982c30cde8cf7304cfccb93e60db38e4f6cafd17ef5c7c",
+        "layers/integration/pathfinders/pathfinders-strategy-ploy-take-cover.pdf": "f5afcb24b4c953c908729cd91bf4ca402955107770547009e1b0cec99adcaa45",
+        "layers/integration/pathfinders/pathfinders-token-guide-token-guide.pdf": "7b6f2e27384a550d25892173214f2aea2702d64426783e9a3d6c4a980acd47e5"
       }
     },
     "extract_backsides": {
@@ -958,261 +958,261 @@
         "structure": {
           "path": "layers/warcom/structure/pathfinders-structure.json",
           "hash": "0efa57575787140bc1cab67282f0b705aa9b5ff23d66832c78776e81af63574f",
-          "modified": "2026-12-03T07:24:26.918916+00:00"
+          "modified": "2026-12-03T08:07:46.010383+00:00"
         }
       },
       "inputs": {
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page01_card1_landscape.pdf": "a0c8f5a39ba107cca2b801e1a958061ba44552d6f4b84581d08b509d8a2e97e2",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page01_card2_landscape.pdf": "677bd51ce63b033b4889d9c6374adf76cf9ae7bac66ef8628eca3e2f32ecb2a3",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page01_card3_landscape.pdf": "a3e09419dd5ccceab4d8ef6fcbaad05670ae0a80878077d4ad466ba2415aa6a5",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page01_card4_landscape.pdf": "4ba799fe7c555d466b880355c732be381c75a16b9710c39bfcb1957802a28f99",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page02_card1_landscape.pdf": "af69e336599b7453f3f2c2ad612d63ad2a6ad049d3e7e322b4aaa5039ea6e81f",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page02_card2_landscape.pdf": "a0b81e880e0187425eac997aafebbd69c6eeb25d58c3c14f86d25521ed4d1f9c",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page02_card3_landscape.pdf": "7d05d4aaa6393ed48af39f08c6d455901153c053edb337cc9fd993bb50dc5a44",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page02_card4_landscape.pdf": "c71dec38face9d025152ea052dda1c26528ce1ed2c69fe2a35335e627ca54a85",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page03_card1_landscape.pdf": "031538a0e99ab02d6fec9909bfc0f72374c20e745a33a7aec14f62da93eea2fb",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page03_card2_landscape.pdf": "0a30dc1f90523e7895d903e84a07806c32a3b78aa76584d3d2beae929b49a8a4",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page03_card3_landscape.pdf": "d5b50ae997b1507456cb4a89e7097a3b9e666ba1a7e265984fad2819224e2d6a",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page03_card4_landscape.pdf": "bc53a7f4664d3330f93834b6a52b8cae76ca43806c1367b4199b22a63f42931d",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page04_card1_landscape.pdf": "c8049c0f0dde11e894ebab3f8f24a90f46ed39124ef1bdfa017de1ad8e5310d9",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page04_card2_landscape.pdf": "4576ec5f27a3e5897694e9be41b22b58a1c21f6402d2d10ede752dd231866739",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page04_card3_landscape.pdf": "74e5a0d750ccc2f0671f8ff987d5496fc81394538a22c1643796c21335cfc5b4",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page04_card4_landscape.pdf": "0ec77ac1b8094d29673c699091dade690ec6b462b2016e750bd47a391d9137ee",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page05_card1_landscape.pdf": "ea66fc485576b01c29047faab393aec28f650dd80c37b90eb5e2174d57432363",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page05_card2_landscape.pdf": "3adc9c288e01c36d05eb8425792ede80d7f0387f090f64fd62d3b749f1fdfcd3",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page05_card3_landscape.pdf": "af7112e380379dc7902f1d25be4a93d9e73edc35eb50f36ee37a5b58cd0527d4",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page05_card4_landscape.pdf": "40316471d9ccc395d08d1b1fd8e40adbffc09556cd72f3edc0901a344d28a705",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page06_card1_portrait.pdf": "565290e6540e11e1e630fd959d6ec6010ca0d032e8940a0689547279ab56abde",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page06_card2_portrait.pdf": "546d71969ae55aebfff7cbb961cdfd864dce4835477cb36ede7ded5fa6764160",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page06_card3_portrait.pdf": "0f2a4202e2ee940c4c8109fac39baeee5aa3238e71ad68be2d5586f52dd5ed95",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page06_card4_portrait.pdf": "bef4a5723a2f79e40ea370a2c4c5f44ec1eff25698fe67044b8734b5904a0bd4",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page07_card1_portrait.pdf": "cb0e674495c44d76b30c73f0fdfb4fb7dd8485d33a2f998067edb7ef97967a2e",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page07_card2_portrait.pdf": "becc2b39a500463b8770ae90ee46682af6778c012fa84e825254bdab13513f2d",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page07_card3_portrait.pdf": "148de4aa9eb2ebe24128c20e798bf850e08a5a17833faa9394e70cdba8cc47d9",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page07_card4_portrait.pdf": "2f42f7ff51595784669e170492bcdb1ba0dbcbcd0d61d141526f2be45bcd5bc2",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page08_card1_portrait.pdf": "ba108b0803f876c4c841d29d77cee80dac6fcaa0e1d3362aa26d81c17979149c",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page08_card2_portrait.pdf": "03c84cfdea2cba1aa4b1d9ecc8b8107510df4f285653c5ff027f3dc66364333a",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page08_card3_portrait.pdf": "d750e582140b780de5351b3eca528a4b2e715ae490b76eb1cf50ce4606e5a889",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page08_card4_portrait.pdf": "1513d42d7c7c1dcf2c499a8c331c305c8a0e71060ca3554d9e9c9160a5bc628e",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page09_card1_portrait.pdf": "12bb732100a8353dd89fe6f13f222796464f295496c8337a5496798b3de4a2dc",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page09_card2_portrait.pdf": "94c7754b804d6d5ef034284f2f1194f7173d0cf6f517e7b1b53614754b8a6e67",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page09_card3_portrait.pdf": "7c3b9dd495a17259ab8118e2520edf8dd85195089fb17dd30596193c6b15773f",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page09_card4_portrait.pdf": "17a50d54bf581ff1e87cde5ca4808374efd0f161544f7657475e601564143045",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page10_card1_portrait.pdf": "048007204a00168376a6cc333a52642bd4ee62d7b09448efdffd23b29d556b8f",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page10_card2_portrait.pdf": "10244b66fb90930f0d3fc1662a8b776d449592a52a6fb48fd4473ed34078107b",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page10_card3_portrait.pdf": "8684b8f30a89f6d51d8f759e4a50adcbce9c25c982ff9768ec6c0a524dd1a9a3",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page10_card4_portrait.pdf": "843b80bb3c74d58c357c4fd84c4f83f9f97614a922dd675590bcbc4b4a855435"
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page01_card1_landscape.pdf": "24510a22ffaf25bc692f2f52a1fc9d4c81656c38d39f23a404eea716f894c7be",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page01_card2_landscape.pdf": "8cbcda809da70ba77c7ca0c6b2d199b49cc815d3d9c024d059b14e7a96aa0f60",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page01_card3_landscape.pdf": "91b6d9cebbb594b1dee1c20a473d2774374c724052ca5bc7b92e081763a591ab",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page01_card4_landscape.pdf": "627845a049a3ecc0c5bde16651fbb7b5c1409179bea5d0d8de272da5d8275ab3",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page02_card1_landscape.pdf": "abd6148a16124510dbc9fa38a1048364aa31f535b7f3c7ff1a30b8bf4a024d4f",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page02_card2_landscape.pdf": "cc0ab3ccd462266728c925352603d30edd75c4f5004f7d2e6dceaddc9438c96d",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page02_card3_landscape.pdf": "de9180748747df41f8c3020107bec965e9b61f80125266b35c738b90504a41f1",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page02_card4_landscape.pdf": "059104ff19f6ca47e700bed13e1946900c40605dc98a4f5b4cdc9449da3c8c7f",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page03_card1_landscape.pdf": "e5bdb61276a68e20926f5bca37d44d7b2494974a958f927aa78add20ff7be3f6",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page03_card2_landscape.pdf": "4c011038e46b79fa280f5ddb07b7fb33a02ab6dd69933c34ada0b946348a266d",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page03_card3_landscape.pdf": "ea09c6e8e263b40fe51b712ec421a760b736849ce9988fc9dee7e95ceadff0da",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page03_card4_landscape.pdf": "68cb6a9a6b4443900e1db2107e3249d001dcb41ecdf7456ada75e1df8fd75921",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page04_card1_landscape.pdf": "299cab1039b375faba50b31bf8a902d0c42fc6d6e9e27b49c426a6795995de1d",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page04_card2_landscape.pdf": "38edf736d7068d78be830c0025271a05a593af7ca888a32b342f80ba53f2e261",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page04_card3_landscape.pdf": "dc6ef1832c92c7e487f8f540bd56f7de1c5ac417456cf4a2a14f0240ca605e14",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page04_card4_landscape.pdf": "1540e44ea82c58bb74293c34edd66e6e24cace7b562cb409d92f9de7f67e0099",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page05_card1_landscape.pdf": "e368d1ef2f67f2e8aaeb58bc365da6b6030bd159887e1b1779de0a794d8d1b4b",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page05_card2_landscape.pdf": "76764312b98165ce58b3e1532f1ab65203cf9e6cd99bcdc80f51ab7999639d01",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page05_card3_landscape.pdf": "2771980f914a5c35add4671a48bcd9cbe7c1c814efebc3cfba6deaa4b4b34d93",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page05_card4_landscape.pdf": "e44d7bd0aba461138f6ca22135f5d69346d2cf60ee38c6e6a4f9587d99562cef",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page06_card1_portrait.pdf": "670c0a17526264e81996f1f5a07d95053d39809b5b3e5c9c94fafee42ec641f9",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page06_card2_portrait.pdf": "ccd947453e94205848fe2dd9ca6c010ade69ff2cdf2cd01e0cdf1bf195c2452f",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page06_card3_portrait.pdf": "4b0999947baf8366ed28e42b127b83d59b982b2fdf42c60aee388a46211cf9ed",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page06_card4_portrait.pdf": "935d3cd4964ad58765a0c056cbfd789c8a4a32b6c072d552daa5734a91d20b53",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page07_card1_portrait.pdf": "1ea24589112caabd715fe4f2fa0354b08e428c013637107132a97da9ea340af6",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page07_card2_portrait.pdf": "39bc176701f4c7b1df7e9e2844b563efbf345aa2284ebad8a1c4823f47133277",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page07_card3_portrait.pdf": "560c34f1f681d5ec8b8f8223412ca55119bbf7949618b3be0f7fa5d17e16aa81",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page07_card4_portrait.pdf": "d10882289273165a505e6c1d8d9cad6255431817038369b602a403b623fbaf64",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page08_card1_portrait.pdf": "1602628737db9dd85a0761786da3fb04f17f2b0dd2b6e07c4a931af8cdaa2ba4",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page08_card2_portrait.pdf": "d752811e4ea1c9fcbfc7d6cb2577e790b02aacee71a935471a8e7bc26e28b912",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page08_card3_portrait.pdf": "f6068b3183d3e5d052fa4137f8b61d6fcfb825b7dd2535bdcb1d3732ed7ac589",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page08_card4_portrait.pdf": "52b2571e6eb9d13343de51a8b9503eb747f768c3f875bab42505621572ad1e32",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page09_card1_portrait.pdf": "c1f673bb2d7a7ac5cf51d52d1bb9ffb4c3f1b4f9eeacb1f5a9b95a93501cd6d6",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page09_card2_portrait.pdf": "c22e7a5e0f731b947120dff29ba120a274bea643da4bc12ca143a5cc15140d13",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page09_card3_portrait.pdf": "f9f03e2819e12a2a341128b08874f4928bfcf77dcdd547f6e86b482e31a31643",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page09_card4_portrait.pdf": "56c9d1c96e10eb2a0549a339f1a183507dc8c72a2662f393ef6a8d01b73434bc",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page10_card1_portrait.pdf": "f4baf9bd2328d2d4dc24c7d13988b939055356ae1fb01ccf0bf9bba17304236a",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page10_card2_portrait.pdf": "bbbc6e2ded27ee0a6de84d2d4f2b0804dc69bb90855193a02414058e0dda5bcb",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page10_card3_portrait.pdf": "ab64041d63812de7128d2f6a7a634b9dac8647ad893a92c54620e21620a1fe41",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page10_card4_portrait.pdf": "c3ab93af99f0cd4c496bdd4dc714c3a11fbd7fe40b237f9f9078c825e100d773"
       },
-      "completed": "2026-12-03T07:24:26.946877+00:00"
+      "completed": "2026-12-03T08:07:46.042315+00:00"
     },
     "integrate_classified": {
       "outputs": {
         "manifest.json": {
           "path": "layers/integration/pathfinders/manifest.json",
           "hash": "0efa57575787140bc1cab67282f0b705aa9b5ff23d66832c78776e81af63574f",
-          "modified": "2026-12-03T07:24:32.268025+00:00"
+          "modified": "2026-12-03T08:07:51.008912+00:00"
         },
         "pathfinders-datacard-shasui-pathfinder.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-datacard-shasui-pathfinder.pdf",
-          "hash": "6ed99ff291f9a263c3b8240b91a67081ad1c453c71ba078d58d3a17c5a37a217",
-          "modified": "2026-12-03T07:24:32.268609+00:00"
+          "hash": "bc47ed0f2c8218ccac64ba7b10bbc9ae74488b7cc8ee9c4822306d1f809c881f",
+          "modified": "2026-12-03T08:07:51.009684+00:00"
         },
         "pathfinders-datacard-assault-grenadier-pathfinder.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-datacard-assault-grenadier-pathfinder.pdf",
-          "hash": "e50c1b76fcb6b04339004eda1b06db5a585a4d1ae4a38b8f9a5af5731273de12",
-          "modified": "2026-12-03T07:24:32.269186+00:00"
+          "hash": "d510ce96e090699b0902b87f8e035ba4dbff75310ad162e788ccd4bfc1a39432",
+          "modified": "2026-12-03T08:07:51.010450+00:00"
         },
         "pathfinders-datacard-blooded-pathfinder.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-datacard-blooded-pathfinder.pdf",
-          "hash": "b9240d70146fbe08d41e9317336f5995fd45012f04e7794699c0a3e6dc4e7857",
-          "modified": "2026-12-03T07:24:32.269754+00:00"
+          "hash": "85f1d3639ad3056fa6719a6b5bd3e6ce569b05adca9ec598e3f4d6c5c64e48ec",
+          "modified": "2026-12-03T08:07:51.011229+00:00"
         },
         "pathfinders-datacard-comms-specialist-pathfinder.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-datacard-comms-specialist-pathfinder.pdf",
-          "hash": "852df0efe9d8f88cda50007da04e1ee6a60cc2d2e8a4e163646d422ec8703523",
-          "modified": "2026-12-03T07:24:32.270333+00:00"
+          "hash": "7b23d8afc974c56db8f650332efb171408a099ab3636025a573b8d37762acea8",
+          "modified": "2026-12-03T08:07:51.012485+00:00"
         },
         "pathfinders-datacard-drone-controller-pathfinder.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-datacard-drone-controller-pathfinder.pdf",
-          "hash": "380942a2063ee18d3f9c6cd68a21ac25b582e993bfaf2a9e9d61eeb6d8495380",
-          "modified": "2026-12-03T07:24:32.270886+00:00"
+          "hash": "e1897959d5ad1839465c2212141775ff188e40e025a9924a61a152a18629e651",
+          "modified": "2026-12-03T08:07:51.013202+00:00"
         },
         "pathfinders-datacard-marksman-pathfinder.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-datacard-marksman-pathfinder.pdf",
-          "hash": "d556e1971d1255fcdb6d99a67aa543395aa65064b7c9c5f1a1fdb9605616abbc",
-          "modified": "2026-12-03T07:24:32.271438+00:00"
+          "hash": "e8677c5cb4f823d1c40bf0ca19f3b3347bd1aa8e5fd8ceff4223fe9bf7e98851",
+          "modified": "2026-12-03T08:07:51.013874+00:00"
         },
         "pathfinders-datacard-medical-technician-pathfinder.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-datacard-medical-technician-pathfinder.pdf",
-          "hash": "e69eb30c7fa076b91ee5133aea00da0cf03c7ca65f3b2f232b3a785434977db0",
-          "modified": "2026-12-03T07:24:32.272067+00:00"
+          "hash": "9977b421d86aa4243a4e34f5eaf87974ee2fdb41ef16f9294f3c00b951c50e29",
+          "modified": "2026-12-03T08:07:51.014617+00:00"
         },
         "pathfinders-datacard-shasla-pathfinder.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-datacard-shasla-pathfinder.pdf",
-          "hash": "44883d598f644307a33b4ae8045cb2aa1fdf45390ed3ca587e6f25bc81e7752a",
-          "modified": "2026-12-03T07:24:32.272638+00:00"
+          "hash": "1cce2c7b71a04dcf949b633b60274e41c3df5e75af81d1a21b01ef417a3abca7",
+          "modified": "2026-12-03T08:07:51.015301+00:00"
         },
         "pathfinders-datacard-transpectral-interference-pathfinder.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-datacard-transpectral-interference-pathfinder.pdf",
-          "hash": "74a2af6573b8410a7eb422675fbcd5779904c5681d686a9ca6d46048da0cc5d2",
-          "modified": "2026-12-03T07:24:32.273211+00:00"
+          "hash": "d75c203eca8c3c9d60073d660c7768523e4e92dbd57fad30dc87995eb8f45609",
+          "modified": "2026-12-03T08:07:51.015982+00:00"
         },
         "pathfinders-datacard-weapons-expert-pathfinder.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-datacard-weapons-expert-pathfinder.pdf",
-          "hash": "018d19fada3836a7e3672282031649f48b2fff148cad9ab8380e9afb59739c2b",
-          "modified": "2026-12-03T07:24:32.273779+00:00"
+          "hash": "8f50db9e56e8958b604aabf200bb5c7a23f168bb144ec5041ca7d56c407c9cc5",
+          "modified": "2026-12-03T08:07:51.016753+00:00"
         },
         "pathfinders-datacard-mb3-recon-drone.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-datacard-mb3-recon-drone.pdf",
-          "hash": "2de0629f7f5e11b3d09a9b7a6dbcfbca2d914c62a342d51a2e96e95dbfc343c6",
-          "modified": "2026-12-03T07:24:32.275109+00:00"
+          "hash": "b4ee6feabc68417577fd1802a68ddb67066687183b5f7520f151f85214afcb99",
+          "modified": "2026-12-03T08:07:51.019395+00:00"
         },
         "pathfinders-datacard-mv1-gun-drone.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-datacard-mv1-gun-drone.pdf",
-          "hash": "647c145436db1f384bb2304a1a79cbb2657033f5af8fe881831ac9647629d4dc",
-          "modified": "2026-12-03T07:24:32.276428+00:00"
+          "hash": "c043df88c86908edb30657e533c10e8f6a0e847e0d7e4a0f3915f5e46078054d",
+          "modified": "2026-12-03T08:07:51.021007+00:00"
         },
         "pathfinders-datacard-mv4-shield-drone.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-datacard-mv4-shield-drone.pdf",
-          "hash": "bc88a9154e649d42b27c1c59464e59aaea18cbd0a58792b0b0df2baa49cc22d2",
-          "modified": "2026-12-03T07:24:32.277768+00:00"
+          "hash": "036c9481bb91bce6945e3d6f34bff1005ce9f388065e9620e49d255357333e8d",
+          "modified": "2026-12-03T08:07:51.022591+00:00"
         },
         "pathfinders-datacard-mv7-marker-drone.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-datacard-mv7-marker-drone.pdf",
-          "hash": "743b92e1099088639b0dd7a40e78441ed4e41fb01395705440c24c967adfc757",
-          "modified": "2026-12-03T07:24:32.279069+00:00"
+          "hash": "78c6378c3c7f4087f0c8370f1f96a3c1c3af1fc3f592005630dc8a88552f21aa",
+          "modified": "2026-12-03T08:07:51.024150+00:00"
         },
         "pathfinders-datacard-mv31-pulse-accelerator-drone.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-datacard-mv31-pulse-accelerator-drone.pdf",
-          "hash": "18450070697719b8ec1763a2c4fa13b91adf0b1e5cdcaf38869ca67dd501c2c2",
-          "modified": "2026-12-03T07:24:32.279676+00:00"
+          "hash": "6325172cdf0c8d5856f99b310a69babf565a92f9c9ecf61ab248c6d96cc7f2fa",
+          "modified": "2026-12-03T08:07:51.024887+00:00"
         },
         "pathfinders-datacard-mv33-grav-inhibitor-drone.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-datacard-mv33-grav-inhibitor-drone.pdf",
-          "hash": "8fb8a040af0d6b0d15c4f2073665d15a7c7daaae87ca6e0a4c9514715996a875",
-          "modified": "2026-12-03T07:24:32.280296+00:00"
+          "hash": "e9e7a3e6653660a3d4a96f41849d6ab13b7131d739b0a1109bbfce139ebed4b1",
+          "modified": "2026-12-03T08:07:51.025596+00:00"
         },
         "pathfinders-equipment-target-analysis-optic.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-equipment-target-analysis-optic.pdf",
-          "hash": "f1fe8ecbeaf2a8dbf29d3d4a33d03ce12e3d486e657092de01010a0dd70c6846",
-          "modified": "2026-12-03T07:24:32.280810+00:00"
+          "hash": "cfc89b9f40c84dce39bc329b26a49a67aba69d35cdecda70539066af7af4e277",
+          "modified": "2026-12-03T08:07:51.026179+00:00"
         },
         "pathfinders-equipment-high-intensity-markerlight.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-equipment-high-intensity-markerlight.pdf",
-          "hash": "7cc4d5418f8a680cb462106f997af411c6d0a55cba2203451097f953c0135334",
-          "modified": "2026-12-03T07:24:32.281325+00:00"
+          "hash": "c72327887e5e0ce8dd02ebf3acddcb5d9f02076b3f53b79def67e4aa30848893",
+          "modified": "2026-12-03T08:07:51.026760+00:00"
         },
         "pathfinders-equipment-photon-grenade.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-equipment-photon-grenade.pdf",
-          "hash": "e55884727fe22471cd299a62b6735ca267360edba16768cf4300c1d17ce6f57a",
-          "modified": "2026-12-03T07:24:32.281909+00:00"
+          "hash": "6e71f576d9d7157fdafdf793853177cb66cfc4a9e0da8c46f82ae57c68f14b77",
+          "modified": "2026-12-03T08:07:51.028385+00:00"
         },
         "pathfinders-equipment-orbital-survey-uplink.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-equipment-orbital-survey-uplink.pdf",
-          "hash": "3ead10385a58b4bfd1e07cd615b66742ae9177136a96170d23c6fe63c502d3e4",
-          "modified": "2026-12-03T07:24:32.282511+00:00"
+          "hash": "d71a576942bf9e810bbc6d00b05f0234f5f43397bcb527482e8643bc4f6ac974",
+          "modified": "2026-12-03T08:07:51.029625+00:00"
         },
         "pathfinders-faction-rule-markerlights.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-faction-rule-markerlights.pdf",
-          "hash": "d3c1b1d07092522e9af8663184edca6b37968f959b2786fc9b4b6255c4ae4793",
-          "modified": "2026-12-03T07:24:32.283214+00:00"
+          "hash": "62e35ea81ff4a2b77e35c35fc2a4441e721f4374c6a355050003c844c3e3e57f",
+          "modified": "2026-12-03T08:07:51.030492+00:00"
         },
         "pathfinders-faction-rule-markerlights-2.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-faction-rule-markerlights-2.pdf",
-          "hash": "bb98947ad8a65c1b3779f69e2095c9e23f6f24a68335f5dac23b9bc25ba98bb9",
-          "modified": "2026-12-03T07:24:32.284099+00:00"
+          "hash": "4e26539962669445970763ac39ca635845ad834358cb2fee73c8de78f1c87a81",
+          "modified": "2026-12-03T08:07:51.031553+00:00"
         },
         "pathfinders-token-guide-token-guide.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-token-guide-token-guide.pdf",
-          "hash": "42d23af3d64fb24d5c515d2b3bfb5f992e14fa583d83d819879a6ae5ca23e7a2",
-          "modified": "2026-12-03T07:24:32.284946+00:00"
+          "hash": "7b6f2e27384a550d25892173214f2aea2702d64426783e9a3d6c4a980acd47e5",
+          "modified": "2026-12-03T08:07:51.032525+00:00"
         },
         "pathfinders-firefight-ploy-a-worthy-cause.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-firefight-ploy-a-worthy-cause.pdf",
-          "hash": "3e5b7e55acf4cc6ad091392c44a5b04023f2c0994a60da935c34e43c3b71356d",
-          "modified": "2026-12-03T07:24:32.285470+00:00"
+          "hash": "c1295012676566bdba7ab85976c7de67747c50900211c005cc7cae299792097a",
+          "modified": "2026-12-03T08:07:51.033114+00:00"
         },
         "pathfinders-firefight-ploy-supporting-fire.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-firefight-ploy-supporting-fire.pdf",
-          "hash": "d772cc0982fd99748502ba810ac512d5c012ba003d1c0b8796212159e29504c2",
-          "modified": "2026-12-03T07:24:32.285980+00:00"
+          "hash": "7fba97e3041c8bb07f15e3a1f599aa13939595ca11820c33aeb5ecc50728cc30",
+          "modified": "2026-12-03T08:07:51.033697+00:00"
         },
         "pathfinders-firefight-ploy-saviour-protocols.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-firefight-ploy-saviour-protocols.pdf",
-          "hash": "201b74507f68aee28ddaac346997073f00c402223840bfbfc4f23317bd9c7c3a",
-          "modified": "2026-12-03T07:24:32.286503+00:00"
+          "hash": "ae87a4dbea82ddf5d5374c6e580bba1b4cf1f6fc6014f79ba6c3465bf42072d7",
+          "modified": "2026-12-03T08:07:51.034287+00:00"
         },
         "pathfinders-firefight-ploy-point-blank-fusillade.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-firefight-ploy-point-blank-fusillade.pdf",
-          "hash": "2ecfdae08541b8fd6a424a0a8ae652d32691c0a17644517e79735d04dadef5e2",
-          "modified": "2026-12-03T07:24:32.287029+00:00"
+          "hash": "773f138a251871410b39c03409f227aa0177c3a6c7b8b86af5c3b361c975faf2",
+          "modified": "2026-12-03T08:07:51.034874+00:00"
         },
         "pathfinders-operatives-selection-operative-selection.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-operatives-selection-operative-selection.pdf",
-          "hash": "8987d44eb903ec5105c1c178bc9dd15c6b503c94c51afd29b6ffafb7474ce2bc",
-          "modified": "2026-12-03T07:24:32.287766+00:00"
+          "hash": "b6118f4d98bf4826e995d9fe4fdb839defe692d3108842dd3dc20d8c76a7eaef",
+          "modified": "2026-12-03T08:07:51.035658+00:00"
         },
         "pathfinders-strategy-ploy-recon-sweep.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-strategy-ploy-recon-sweep.pdf",
-          "hash": "6d18c59e3753fd48f1f6f6d72f841d6a81817a5ee62631bafee8dd858599a6ed",
-          "modified": "2026-12-03T07:24:32.288633+00:00"
+          "hash": "cbb2e2f11788e18a1beac618befb2e74e0fe666636f23afdc3fef6e3151a0fed",
+          "modified": "2026-12-03T08:07:51.036618+00:00"
         },
         "pathfinders-strategy-ploy-suppressing-fire.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-strategy-ploy-suppressing-fire.pdf",
-          "hash": "b315f3aded5a35f0df062b5e5a537a1366235cd183769fdf7a5add2065a918b9",
-          "modified": "2026-12-03T07:24:32.289478+00:00"
+          "hash": "14b69e81fcaa4e02e4982c30cde8cf7304cfccb93e60db38e4f6cafd17ef5c7c",
+          "modified": "2026-12-03T08:07:51.037576+00:00"
         },
         "pathfinders-strategy-ploy-bonded.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-strategy-ploy-bonded.pdf",
-          "hash": "36896b34fbf14562a8220ef6c8dad59b411d4e4482c4625ecbee4eeeeb7e84e2",
-          "modified": "2026-12-03T07:24:32.289982+00:00"
+          "hash": "1db14da3aab253923b9db268cc01fde9c8fba2f7a38d3ca61ff0559b7c29b72e",
+          "modified": "2026-12-03T08:07:51.038214+00:00"
         },
         "pathfinders-strategy-ploy-take-cover.pdf": {
           "path": "layers/integration/pathfinders/pathfinders-strategy-ploy-take-cover.pdf",
-          "hash": "1d5879bf8f50f96c8552aa2f17bcc1acc7b0c457030b44923e6520cf3c0efda5",
-          "modified": "2026-12-03T07:24:32.290485+00:00"
+          "hash": "f5afcb24b4c953c908729cd91bf4ca402955107770547009e1b0cec99adcaa45",
+          "modified": "2026-12-03T08:07:51.038860+00:00"
         }
       },
       "inputs": {
         "layers/warcom/structure/pathfinders-structure.json": "0efa57575787140bc1cab67282f0b705aa9b5ff23d66832c78776e81af63574f",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page01_card1_landscape.pdf": "a0c8f5a39ba107cca2b801e1a958061ba44552d6f4b84581d08b509d8a2e97e2",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page01_card2_landscape.pdf": "677bd51ce63b033b4889d9c6374adf76cf9ae7bac66ef8628eca3e2f32ecb2a3",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page01_card3_landscape.pdf": "a3e09419dd5ccceab4d8ef6fcbaad05670ae0a80878077d4ad466ba2415aa6a5",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page01_card4_landscape.pdf": "4ba799fe7c555d466b880355c732be381c75a16b9710c39bfcb1957802a28f99",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page02_card1_landscape.pdf": "af69e336599b7453f3f2c2ad612d63ad2a6ad049d3e7e322b4aaa5039ea6e81f",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page02_card2_landscape.pdf": "a0b81e880e0187425eac997aafebbd69c6eeb25d58c3c14f86d25521ed4d1f9c",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page02_card3_landscape.pdf": "7d05d4aaa6393ed48af39f08c6d455901153c053edb337cc9fd993bb50dc5a44",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page02_card4_landscape.pdf": "c71dec38face9d025152ea052dda1c26528ce1ed2c69fe2a35335e627ca54a85",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page03_card1_landscape.pdf": "031538a0e99ab02d6fec9909bfc0f72374c20e745a33a7aec14f62da93eea2fb",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page03_card2_landscape.pdf": "0a30dc1f90523e7895d903e84a07806c32a3b78aa76584d3d2beae929b49a8a4",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page03_card3_landscape.pdf": "d5b50ae997b1507456cb4a89e7097a3b9e666ba1a7e265984fad2819224e2d6a",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page03_card4_landscape.pdf": "bc53a7f4664d3330f93834b6a52b8cae76ca43806c1367b4199b22a63f42931d",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page04_card1_landscape.pdf": "c8049c0f0dde11e894ebab3f8f24a90f46ed39124ef1bdfa017de1ad8e5310d9",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page04_card2_landscape.pdf": "4576ec5f27a3e5897694e9be41b22b58a1c21f6402d2d10ede752dd231866739",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page04_card3_landscape.pdf": "74e5a0d750ccc2f0671f8ff987d5496fc81394538a22c1643796c21335cfc5b4",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page04_card4_landscape.pdf": "0ec77ac1b8094d29673c699091dade690ec6b462b2016e750bd47a391d9137ee",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page05_card1_landscape.pdf": "ea66fc485576b01c29047faab393aec28f650dd80c37b90eb5e2174d57432363",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page05_card2_landscape.pdf": "3adc9c288e01c36d05eb8425792ede80d7f0387f090f64fd62d3b749f1fdfcd3",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page09_card3_portrait.pdf": "7c3b9dd495a17259ab8118e2520edf8dd85195089fb17dd30596193c6b15773f",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page09_card4_portrait.pdf": "17a50d54bf581ff1e87cde5ca4808374efd0f161544f7657475e601564143045",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page10_card1_portrait.pdf": "048007204a00168376a6cc333a52642bd4ee62d7b09448efdffd23b29d556b8f",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page10_card2_portrait.pdf": "10244b66fb90930f0d3fc1662a8b776d449592a52a6fb48fd4473ed34078107b",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page06_card3_portrait.pdf": "0f2a4202e2ee940c4c8109fac39baeee5aa3238e71ad68be2d5586f52dd5ed95",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page06_card4_portrait.pdf": "bef4a5723a2f79e40ea370a2c4c5f44ec1eff25698fe67044b8734b5904a0bd4",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page07_card1_portrait.pdf": "cb0e674495c44d76b30c73f0fdfb4fb7dd8485d33a2f998067edb7ef97967a2e",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page07_card2_portrait.pdf": "becc2b39a500463b8770ae90ee46682af6778c012fa84e825254bdab13513f2d",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page08_card3_portrait.pdf": "d750e582140b780de5351b3eca528a4b2e715ae490b76eb1cf50ce4606e5a889",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page08_card4_portrait.pdf": "1513d42d7c7c1dcf2c499a8c331c305c8a0e71060ca3554d9e9c9160a5bc628e",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page09_card1_portrait.pdf": "12bb732100a8353dd89fe6f13f222796464f295496c8337a5496798b3de4a2dc",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page09_card2_portrait.pdf": "94c7754b804d6d5ef034284f2f1194f7173d0cf6f517e7b1b53614754b8a6e67",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page06_card1_portrait.pdf": "565290e6540e11e1e630fd959d6ec6010ca0d032e8940a0689547279ab56abde",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page06_card2_portrait.pdf": "546d71969ae55aebfff7cbb961cdfd864dce4835477cb36ede7ded5fa6764160",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page07_card3_portrait.pdf": "148de4aa9eb2ebe24128c20e798bf850e08a5a17833faa9394e70cdba8cc47d9",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page07_card4_portrait.pdf": "2f42f7ff51595784669e170492bcdb1ba0dbcbcd0d61d141526f2be45bcd5bc2",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page08_card1_portrait.pdf": "ba108b0803f876c4c841d29d77cee80dac6fcaa0e1d3362aa26d81c17979149c",
-        "layers/warcom/extracted/pathfinders/cards/pathfinders_page08_card2_portrait.pdf": "03c84cfdea2cba1aa4b1d9ecc8b8107510df4f285653c5ff027f3dc66364333a"
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page01_card1_landscape.pdf": "24510a22ffaf25bc692f2f52a1fc9d4c81656c38d39f23a404eea716f894c7be",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page01_card2_landscape.pdf": "8cbcda809da70ba77c7ca0c6b2d199b49cc815d3d9c024d059b14e7a96aa0f60",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page01_card3_landscape.pdf": "91b6d9cebbb594b1dee1c20a473d2774374c724052ca5bc7b92e081763a591ab",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page01_card4_landscape.pdf": "627845a049a3ecc0c5bde16651fbb7b5c1409179bea5d0d8de272da5d8275ab3",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page02_card1_landscape.pdf": "abd6148a16124510dbc9fa38a1048364aa31f535b7f3c7ff1a30b8bf4a024d4f",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page02_card2_landscape.pdf": "cc0ab3ccd462266728c925352603d30edd75c4f5004f7d2e6dceaddc9438c96d",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page02_card3_landscape.pdf": "de9180748747df41f8c3020107bec965e9b61f80125266b35c738b90504a41f1",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page02_card4_landscape.pdf": "059104ff19f6ca47e700bed13e1946900c40605dc98a4f5b4cdc9449da3c8c7f",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page03_card1_landscape.pdf": "e5bdb61276a68e20926f5bca37d44d7b2494974a958f927aa78add20ff7be3f6",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page03_card2_landscape.pdf": "4c011038e46b79fa280f5ddb07b7fb33a02ab6dd69933c34ada0b946348a266d",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page03_card3_landscape.pdf": "ea09c6e8e263b40fe51b712ec421a760b736849ce9988fc9dee7e95ceadff0da",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page03_card4_landscape.pdf": "68cb6a9a6b4443900e1db2107e3249d001dcb41ecdf7456ada75e1df8fd75921",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page04_card1_landscape.pdf": "299cab1039b375faba50b31bf8a902d0c42fc6d6e9e27b49c426a6795995de1d",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page04_card2_landscape.pdf": "38edf736d7068d78be830c0025271a05a593af7ca888a32b342f80ba53f2e261",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page04_card3_landscape.pdf": "dc6ef1832c92c7e487f8f540bd56f7de1c5ac417456cf4a2a14f0240ca605e14",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page04_card4_landscape.pdf": "1540e44ea82c58bb74293c34edd66e6e24cace7b562cb409d92f9de7f67e0099",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page05_card1_landscape.pdf": "e368d1ef2f67f2e8aaeb58bc365da6b6030bd159887e1b1779de0a794d8d1b4b",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page05_card2_landscape.pdf": "76764312b98165ce58b3e1532f1ab65203cf9e6cd99bcdc80f51ab7999639d01",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page09_card3_portrait.pdf": "f9f03e2819e12a2a341128b08874f4928bfcf77dcdd547f6e86b482e31a31643",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page09_card4_portrait.pdf": "56c9d1c96e10eb2a0549a339f1a183507dc8c72a2662f393ef6a8d01b73434bc",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page10_card1_portrait.pdf": "f4baf9bd2328d2d4dc24c7d13988b939055356ae1fb01ccf0bf9bba17304236a",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page10_card2_portrait.pdf": "bbbc6e2ded27ee0a6de84d2d4f2b0804dc69bb90855193a02414058e0dda5bcb",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page06_card3_portrait.pdf": "4b0999947baf8366ed28e42b127b83d59b982b2fdf42c60aee388a46211cf9ed",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page06_card4_portrait.pdf": "935d3cd4964ad58765a0c056cbfd789c8a4a32b6c072d552daa5734a91d20b53",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page07_card1_portrait.pdf": "1ea24589112caabd715fe4f2fa0354b08e428c013637107132a97da9ea340af6",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page07_card2_portrait.pdf": "39bc176701f4c7b1df7e9e2844b563efbf345aa2284ebad8a1c4823f47133277",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page08_card3_portrait.pdf": "f6068b3183d3e5d052fa4137f8b61d6fcfb825b7dd2535bdcb1d3732ed7ac589",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page08_card4_portrait.pdf": "52b2571e6eb9d13343de51a8b9503eb747f768c3f875bab42505621572ad1e32",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page09_card1_portrait.pdf": "c1f673bb2d7a7ac5cf51d52d1bb9ffb4c3f1b4f9eeacb1f5a9b95a93501cd6d6",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page09_card2_portrait.pdf": "c22e7a5e0f731b947120dff29ba120a274bea643da4bc12ca143a5cc15140d13",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page06_card1_portrait.pdf": "670c0a17526264e81996f1f5a07d95053d39809b5b3e5c9c94fafee42ec641f9",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page06_card2_portrait.pdf": "ccd947453e94205848fe2dd9ca6c010ade69ff2cdf2cd01e0cdf1bf195c2452f",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page07_card3_portrait.pdf": "560c34f1f681d5ec8b8f8223412ca55119bbf7949618b3be0f7fa5d17e16aa81",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page07_card4_portrait.pdf": "d10882289273165a505e6c1d8d9cad6255431817038369b602a403b623fbaf64",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page08_card1_portrait.pdf": "1602628737db9dd85a0761786da3fb04f17f2b0dd2b6e07c4a931af8cdaa2ba4",
+        "layers/warcom/extracted/pathfinders/cards/pathfinders_page08_card2_portrait.pdf": "d752811e4ea1c9fcbfc7d6cb2577e790b02aacee71a935471a8e7bc26e28b912"
       },
-      "completed": "2026-12-03T07:24:32.317279+00:00"
+      "completed": "2026-12-03T08:07:51.073808+00:00"
     },
     "extract_artwork": {
       "outputs": {},
